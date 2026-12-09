@@ -6,7 +6,7 @@ Blog post: [Six-servo desk arm: CAD to RViz, Gazebo, MuJoCo](https://protojoint.
 
 ## Files
 
-- `arm6.protojoint.json`: the design. Open https://protojoint.ai/app/, click **Open** and pick this file. It holds the sketches, features, parts and joints, so you can change it and export again.
+- `arm6.protojoint.json`: the design. Open https://protojoint.ai/app/, click **Open ▾ › Open file…** and pick this file. It holds the sketches, features, parts and joints, so you can change it and export again.
 - `arm6/`: the ROS 2 package exported from the design: the URDF, the meshes, launch files for RViz and Gazebo, an SDF model, and an MJCF model (`arm6.xml`, `scene.xml`) for MuJoCo.
 
 ## Run it

@@ -6,7 +6,7 @@ Blog post: [Pick-and-place gantry: T-slot to Gazebo, MuJoCo](https://protojoint.
 
 ## Files
 
-- `gantry.protojoint.json`: the design. Open https://protojoint.ai/app/, click **Open** and pick this file. It holds the sketches, features, parts and joints, so you can change it and export again.
+- `gantry.protojoint.json`: the design. Open https://protojoint.ai/app/, click **Open ▾ › Open file…** and pick this file. It holds the sketches, features, parts and joints, so you can change it and export again.
 - `gantry/`: the ROS 2 package exported from the design: the URDF, the meshes, launch files for RViz and Gazebo, an SDF model, and an MJCF model (`gantry.xml`, `scene.xml`) for MuJoCo.
 
 ## Run it
