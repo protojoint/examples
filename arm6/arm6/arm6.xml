@@ -1,0 +1,202 @@
+<!-- arm6, exported from ProtoJoint. Units: meters, radians, kilograms, kg*m^2. A body's frame is its joint's frame; the meshes are in it. The links collide with the world but not with one another (contype 1, conaffinity 0). -->
+<mujoco model="arm6">
+  <compiler angle="radian" meshdir="meshes" autolimits="true"/>
+  <asset>
+    <material name="color_2e3237" rgba="0.180392156863 0.196078431373 0.21568627451 1"/>
+    <material name="color_b8bdc3" rgba="0.721568627451 0.741176470588 0.764705882353 1"/>
+    <material name="color_1d1e20" rgba="0.113725490196 0.117647058824 0.125490196078 1"/>
+    <material name="color_202124" rgba="0.125490196078 0.129411764706 0.141176470588 1"/>
+    <material name="color_d0302b" rgba="0.81568627451 0.188235294118 0.16862745098 1"/>
+    <material name="color_e8c21a" rgba="0.909803921569 0.760784313725 0.101960784314 1"/>
+    <material name="color_c8ccd2" rgba="0.78431372549 0.8 0.823529411765 1"/>
+    <material name="color_9ea3a9" rgba="0.619607843137 0.639215686275 0.662745098039 1"/>
+    <material name="color_3b3d41" rgba="0.23137254902 0.239215686275 0.254901960784 1"/>
+    <material name="color_ebe9e2" rgba="0.921568627451 0.913725490196 0.886274509804 1"/>
+    <material name="color_d2a33a" rgba="0.823529411765 0.639215686275 0.227450980392 1"/>
+    <material name="color_f08a24" rgba="0.941176470588 0.541176470588 0.141176470588 1"/>
+    <material name="color_1d6a3a" rgba="0.113725490196 0.41568627451 0.227450980392 1"/>
+    <material name="color_c3c7cc" rgba="0.764705882353 0.780392156863 0.8 1"/>
+    <material name="color_1c1d20" rgba="0.109803921569 0.113725490196 0.125490196078 1"/>
+    <material name="color_24324a" rgba="0.141176470588 0.196078431373 0.290196078431 1"/>
+    <material name="color_c98a2b" rgba="0.788235294118 0.541176470588 0.16862745098 1"/>
+    <material name="color_2a2b2e" rgba="0.164705882353 0.16862745098 0.180392156863 1"/>
+    <mesh name="base_link_1" file="base_link_1.stl"/>
+    <mesh name="base_link_2" file="base_link_2.stl"/>
+    <mesh name="base_link_3" file="base_link_3.stl"/>
+    <mesh name="base_link_4" file="base_link_4.stl"/>
+    <mesh name="base_link_5" file="base_link_5.stl"/>
+    <mesh name="base_link_6" file="base_link_6.stl"/>
+    <mesh name="base_link_7" file="base_link_7.stl"/>
+    <mesh name="base_link_8" file="base_link_8.stl"/>
+    <mesh name="base_link_9" file="base_link_9.stl"/>
+    <mesh name="base_link_10" file="base_link_10.stl"/>
+    <mesh name="base_link_11" file="base_link_11.stl"/>
+    <mesh name="shoulder_1" file="shoulder_1.stl"/>
+    <mesh name="shoulder_2" file="shoulder_2.stl"/>
+    <mesh name="shoulder_3" file="shoulder_3.stl"/>
+    <mesh name="shoulder_4" file="shoulder_4.stl"/>
+    <mesh name="shoulder_5" file="shoulder_5.stl"/>
+    <mesh name="shoulder_6" file="shoulder_6.stl"/>
+    <mesh name="shoulder_7" file="shoulder_7.stl"/>
+    <mesh name="shoulder_8" file="shoulder_8.stl"/>
+    <mesh name="shoulder_9" file="shoulder_9.stl"/>
+    <mesh name="upper_arm_1" file="upper_arm_1.stl"/>
+    <mesh name="upper_arm_2" file="upper_arm_2.stl"/>
+    <mesh name="upper_arm_3" file="upper_arm_3.stl"/>
+    <mesh name="upper_arm_4" file="upper_arm_4.stl"/>
+    <mesh name="upper_arm_5" file="upper_arm_5.stl"/>
+    <mesh name="upper_arm_6" file="upper_arm_6.stl"/>
+    <mesh name="upper_arm_7" file="upper_arm_7.stl"/>
+    <mesh name="upper_arm_8" file="upper_arm_8.stl"/>
+    <mesh name="upper_arm_9" file="upper_arm_9.stl"/>
+    <mesh name="forearm_1" file="forearm_1.stl"/>
+    <mesh name="forearm_2" file="forearm_2.stl"/>
+    <mesh name="forearm_3" file="forearm_3.stl"/>
+    <mesh name="forearm_4" file="forearm_4.stl"/>
+    <mesh name="forearm_5" file="forearm_5.stl"/>
+    <mesh name="forearm_6" file="forearm_6.stl"/>
+    <mesh name="forearm_7" file="forearm_7.stl"/>
+    <mesh name="forearm_8" file="forearm_8.stl"/>
+    <mesh name="forearm_9" file="forearm_9.stl"/>
+    <mesh name="wrist_1" file="wrist_1.stl"/>
+    <mesh name="wrist_2" file="wrist_2.stl"/>
+    <mesh name="wrist_3" file="wrist_3.stl"/>
+    <mesh name="wrist_4" file="wrist_4.stl"/>
+    <mesh name="wrist_5" file="wrist_5.stl"/>
+    <mesh name="wrist_6" file="wrist_6.stl"/>
+    <mesh name="wrist_7" file="wrist_7.stl"/>
+    <mesh name="wrist_8" file="wrist_8.stl"/>
+    <mesh name="wrist_9" file="wrist_9.stl"/>
+    <mesh name="hand_1" file="hand_1.stl"/>
+    <mesh name="hand_2" file="hand_2.stl"/>
+    <mesh name="hand_3" file="hand_3.stl"/>
+    <mesh name="hand_4" file="hand_4.stl"/>
+    <mesh name="hand_5" file="hand_5.stl"/>
+    <mesh name="hand_6" file="hand_6.stl"/>
+    <mesh name="hand_7" file="hand_7.stl"/>
+    <mesh name="hand_8" file="hand_8.stl"/>
+    <mesh name="hand_9" file="hand_9.stl"/>
+    <mesh name="hand_10" file="hand_10.stl"/>
+    <mesh name="hand_11" file="hand_11.stl"/>
+    <mesh name="hand_12" file="hand_12.stl"/>
+    <mesh name="hand_13" file="hand_13.stl"/>
+    <mesh name="hand_14" file="hand_14.stl"/>
+    <mesh name="hand_15" file="hand_15.stl"/>
+    <mesh name="jaw_left_1" file="jaw_left_1.stl"/>
+    <mesh name="jaw_left_2" file="jaw_left_2.stl"/>
+    <mesh name="jaw_right_1" file="jaw_right_1.stl"/>
+    <mesh name="jaw_right_2" file="jaw_right_2.stl"/>
+  </asset>
+  <worldbody>
+    <body name="base_link" pos="0 0 0" quat="1 0 0 0">
+      <inertial pos="-0.0194584518523 0.0000952100229858 0.0158484534918" mass="0.427054135577" fullinertia="0.000364939868441 0.000532961853136 0.000533285320439 0.00000155472901898 -0.0000837023698744 -2.2417139189e-7"/>
+      <geom type="mesh" mesh="base_link_1" material="color_2e3237" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_2" material="color_b8bdc3" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_3" material="color_1d1e20" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_4" material="color_202124" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_5" material="color_d0302b" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_6" material="color_e8c21a" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_7" material="color_c8ccd2" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_8" material="color_9ea3a9" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_9" material="color_3b3d41" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_10" material="color_ebe9e2" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_11" material="color_d2a33a" contype="1" conaffinity="0"/>
+      <body name="shoulder" pos="0 0 0.052" quat="1 0 0 0">
+        <joint name="shoulder_pan" type="hinge" axis="0 0 1" range="-2.61799387799 2.61799387799" damping="1.2042365202"/>
+        <inertial pos="-0.0000195759479408 -0.000576617957966 0.0188049802171" mass="0.0893173683519" fullinertia="0.0000349007598973 0.0000335287662459 0.0000192677293288 2.27077096945e-8 9.83048367699e-9 2.22778407244e-7"/>
+        <geom type="mesh" mesh="shoulder_1" material="color_f08a24" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="shoulder_2" material="color_202124" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="shoulder_3" material="color_d0302b" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="shoulder_4" material="color_e8c21a" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="shoulder_5" material="color_c8ccd2" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="shoulder_6" material="color_9ea3a9" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="shoulder_7" material="color_3b3d41" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="shoulder_8" material="color_ebe9e2" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="shoulder_9" material="color_d2a33a" contype="1" conaffinity="0"/>
+        <body name="upper_arm" pos="0 0.0191 0.036" quat="0 0 -0.707106781187 0.707106781187">
+          <joint name="shoulder_lift" type="hinge" axis="0 0 1" range="-1.74532925199 1.74532925199" damping="1.524081321"/>
+          <inertial pos="1.73887088788e-10 -0.107451360518 0.0109011569701" mass="0.1146312533" fullinertia="0.000227868944401 0.0000307766423533 0.000220502065898 3.93274700434e-13 -1.72563461645e-13 0.0000318023068227"/>
+          <geom type="mesh" mesh="upper_arm_1" material="color_f08a24" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="upper_arm_2" material="color_202124" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="upper_arm_3" material="color_d0302b" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="upper_arm_4" material="color_e8c21a" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="upper_arm_5" material="color_c8ccd2" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="upper_arm_6" material="color_9ea3a9" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="upper_arm_7" material="color_3b3d41" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="upper_arm_8" material="color_ebe9e2" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="upper_arm_9" material="color_d2a33a" contype="1" conaffinity="0"/>
+          <body name="forearm" pos="0 -0.14 0.0442" quat="0 0 0 -1">
+            <joint name="elbow_flex" type="hinge" axis="0 0 1" range="-1.1344640138 1.91986217719" damping="1.20415287032"/>
+            <inertial pos="0.113884694505 3.46491153233e-10 -0.0164888303719" mass="0.117319371592" fullinertia="0.0000316036695201 0.000274704634453 0.000267056901616 -9.4701955168e-13 0.0000369475541679 3.68705216054e-13"/>
+            <geom type="mesh" mesh="forearm_1" material="color_f08a24" contype="1" conaffinity="0"/>
+            <geom type="mesh" mesh="forearm_2" material="color_202124" contype="1" conaffinity="0"/>
+            <geom type="mesh" mesh="forearm_3" material="color_d0302b" contype="1" conaffinity="0"/>
+            <geom type="mesh" mesh="forearm_4" material="color_e8c21a" contype="1" conaffinity="0"/>
+            <geom type="mesh" mesh="forearm_5" material="color_c8ccd2" contype="1" conaffinity="0"/>
+            <geom type="mesh" mesh="forearm_6" material="color_9ea3a9" contype="1" conaffinity="0"/>
+            <geom type="mesh" mesh="forearm_7" material="color_3b3d41" contype="1" conaffinity="0"/>
+            <geom type="mesh" mesh="forearm_8" material="color_ebe9e2" contype="1" conaffinity="0"/>
+            <geom type="mesh" mesh="forearm_9" material="color_d2a33a" contype="1" conaffinity="0"/>
+            <body name="wrist" pos="0.15 0 -0.0502" quat="0 -0.707106781187 0.707106781186 0">
+              <joint name="wrist_flex" type="hinge" axis="0 0 1" range="-1.65806278939 1.57079632679" damping="0.358951928588"/>
+              <inertial pos="0.0115109723689 -0.0319962080535 -0.0186907879559" mass="0.108186722531" fullinertia="0.0000377136244884 0.0000411592241134 0.0000467572149877 0.00000241215116099 0.00000197865832748 -0.00000683456707773"/>
+              <geom type="mesh" mesh="wrist_1" material="color_f08a24" contype="1" conaffinity="0"/>
+              <geom type="mesh" mesh="wrist_2" material="color_202124" contype="1" conaffinity="0"/>
+              <geom type="mesh" mesh="wrist_3" material="color_d0302b" contype="1" conaffinity="0"/>
+              <geom type="mesh" mesh="wrist_4" material="color_e8c21a" contype="1" conaffinity="0"/>
+              <geom type="mesh" mesh="wrist_5" material="color_c8ccd2" contype="1" conaffinity="0"/>
+              <geom type="mesh" mesh="wrist_6" material="color_9ea3a9" contype="1" conaffinity="0"/>
+              <geom type="mesh" mesh="wrist_7" material="color_3b3d41" contype="1" conaffinity="0"/>
+              <geom type="mesh" mesh="wrist_8" material="color_ebe9e2" contype="1" conaffinity="0"/>
+              <geom type="mesh" mesh="wrist_9" material="color_d2a33a" contype="1" conaffinity="0"/>
+              <body name="hand" pos="0 -0.062 -0.0251" quat="0.5 0.500000000001 -0.499999999999 0.5">
+                <joint name="wrist_roll" type="hinge" axis="0 0 1" range="-2.79252680319 2.79252680319" damping="0.0296455931701"/>
+                <inertial pos="0.0081273108317 -0.0182084241336 0.0174955959367" mass="0.113088071115" fullinertia="0.0000711549257668 0.0000465295652894 0.0000525794523235 0.00000229262153513 -0.00000210865351131 0.0000131413329434"/>
+                <geom type="mesh" mesh="hand_1" material="color_f08a24" contype="1" conaffinity="0"/>
+                <geom type="mesh" mesh="hand_2" material="color_202124" contype="1" conaffinity="0"/>
+                <geom type="mesh" mesh="hand_3" material="color_d0302b" contype="1" conaffinity="0"/>
+                <geom type="mesh" mesh="hand_4" material="color_e8c21a" contype="1" conaffinity="0"/>
+                <geom type="mesh" mesh="hand_5" material="color_c8ccd2" contype="1" conaffinity="0"/>
+                <geom type="mesh" mesh="hand_6" material="color_9ea3a9" contype="1" conaffinity="0"/>
+                <geom type="mesh" mesh="hand_7" material="color_3b3d41" contype="1" conaffinity="0"/>
+                <geom type="mesh" mesh="hand_8" material="color_ebe9e2" contype="1" conaffinity="0"/>
+                <geom type="mesh" mesh="hand_9" material="color_d2a33a" contype="1" conaffinity="0"/>
+                <geom type="mesh" mesh="hand_10" material="color_1d6a3a" contype="1" conaffinity="0"/>
+                <geom type="mesh" mesh="hand_11" material="color_c3c7cc" contype="1" conaffinity="0"/>
+                <geom type="mesh" mesh="hand_12" material="color_1c1d20" contype="1" conaffinity="0"/>
+                <geom type="mesh" mesh="hand_13" material="color_24324a" contype="1" conaffinity="0"/>
+                <geom type="mesh" mesh="hand_14" material="color_c98a2b" contype="1" conaffinity="0"/>
+                <geom type="mesh" mesh="hand_15" material="color_2a2b2e" contype="1" conaffinity="0"/>
+                <site name="wrist_camera" pos="-2.44167306818e-10 0.0199620004349 0.0110999998093" quat="0.5 -0.5 -0.5 -0.5" size="0.005" group="4"/>
+                <camera name="wrist_camera" mode="fixed" pos="-2.44167306818e-10 0.0199620004349 0.0110999998093" xyaxes="-1 -1.33149047343e-12 0 -1.33165700689e-12 1 0" fovy="40.9522057525" resolution="640 368"/>
+                <body name="jaw_left" pos="0.011 0.00300000000001 0.036" quat="0.5 -0.5 -0.5 -0.5">
+                  <joint name="gripper" type="hinge" axis="0 0 1" range="0 0.785398163397" damping="0.00188039656883"/>
+                  <inertial pos="0.022090218307 -0.00308334304336 -0.00297695686914" mass="0.00661889223981" fullinertia="1.88239721628e-7 0.00000282625049978 0.00000297519061704 3.29532884254e-7 -3.41793990375e-9 1.07018051903e-9"/>
+                  <geom type="mesh" mesh="jaw_left_1" material="color_f08a24" contype="1" conaffinity="0"/>
+                  <geom type="mesh" mesh="jaw_left_2" material="color_1d1e20" contype="1" conaffinity="0"/>
+                </body>
+                <body name="jaw_right" pos="-0.011 0.00299999999998 0.036" quat="0.5 -0.5 -0.5 -0.5">
+                  <joint name="gripper_mimic" type="hinge" axis="0 0 1" range="-0.785398163397 0"/>
+                  <inertial pos="0.0205482637868 0.0028681177035 -0.00297856533943" mass="0.00711557803834" fullinertia="2.01776031163e-7 0.00000306084787129 0.00000322034369265 -3.61001578345e-7 -3.65311880723e-9 -1.10300668786e-9"/>
+                  <geom type="mesh" mesh="jaw_right_1" material="color_f08a24" contype="1" conaffinity="0"/>
+                  <geom type="mesh" mesh="jaw_right_2" material="color_1d1e20" contype="1" conaffinity="0"/>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <equality>
+    <joint joint1="gripper_mimic" joint2="gripper" polycoef="0 -1 0 0 0"/>
+  </equality>
+  <actuator>
+    <position name="shoulder_pan" joint="shoulder_pan" kp="29" ctrlrange="-2.61799387799 2.61799387799" forcerange="-2.9 2.9"/>
+    <position name="shoulder_lift" joint="shoulder_lift" kp="29" ctrlrange="-1.74532925199 1.74532925199" forcerange="-2.9 2.9"/>
+    <position name="elbow_flex" joint="elbow_flex" kp="29" ctrlrange="-1.1344640138 1.91986217719" forcerange="-2.9 2.9"/>
+    <position name="wrist_flex" joint="wrist_flex" kp="26.9213946441" ctrlrange="-1.65806278939 1.57079632679" forcerange="-2.9 2.9"/>
+    <position name="wrist_roll" joint="wrist_roll" kp="2.22341948776" ctrlrange="-2.79252680319 2.79252680319" forcerange="-2.9 2.9"/>
+    <position name="gripper" joint="gripper" kp="0.141029742662" ctrlrange="0 0.785398163397" forcerange="-2.9 2.9"/>
+  </actuator>
+</mujoco>

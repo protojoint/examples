@@ -1,0 +1,2609 @@
+<?xml version="1.0"?>
+<!-- robot_dog world, exported from ProtoJoint. Units: meters, radians, kilograms, kg*m^2. Link poses are at the joints' zero; each joint's frame is its child link's. -->
+<sdf version="1.9">
+  <world name="default">
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics"/>
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands"/>
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster"/>
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    <plugin filename="gz-sim-imu-system" name="gz::sim::systems::Imu"/>
+    <light type="directional" name="sun">
+      <cast_shadows>true</cast_shadows>
+      <pose>0 0 10 0 0 0</pose>
+      <diffuse>0.8 0.8 0.8 1</diffuse>
+      <specular>0.2 0.2 0.2 1</specular>
+      <direction>-0.5 0.1 -0.9</direction>
+    </light>
+    <model name="ground_plane">
+      <static>true</static>
+      <pose>0 0 0.0000028214380145 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>20 20</size>
+            </plane>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>20 20</size>
+            </plane>
+          </geometry>
+          <material>
+            <ambient>0.8 0.8 0.8 1</ambient>
+            <diffuse>0.8 0.8 0.8 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="robot_dog">
+      <pose>0 0 0 0 0 0</pose>
+      <link name="base_link">
+        <pose>0 0 0 0 0 0</pose>
+        <inertial>
+          <pose>0.00980691045127 0.0000036576392751 0.168542583023 0 0 0</pose>
+          <mass>0.742675895784</mass>
+          <inertia>
+            <ixx>0.00073268859068</ixx>
+            <ixy>-9.92417743333e-7</ixy>
+            <ixz>-0.000153586953754</ixz>
+            <iyy>0.00450669360238</iyy>
+            <iyz>-9.98876145129e-7</iyz>
+            <izz>0.00466484193695</izz>
+          </inertia>
+        </inertial>
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_1.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.18431372549 0.196078431373 0.21568627451 1</ambient>
+            <diffuse>0.18431372549 0.196078431373 0.21568627451 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_1.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_2">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_2.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.788235294118 0.807843137255 0.83137254902 1</ambient>
+            <diffuse>0.788235294118 0.807843137255 0.83137254902 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_2">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_2.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_3">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_3.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 0.478431372549 0.101960784314 1</ambient>
+            <diffuse>1 0.478431372549 0.101960784314 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_3">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_3.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_4">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_4.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.125490196078 0.129411764706 0.141176470588 1</ambient>
+            <diffuse>0.125490196078 0.129411764706 0.141176470588 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_4">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_4.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_5">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_5.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.81568627451 0.188235294118 0.16862745098 1</ambient>
+            <diffuse>0.81568627451 0.188235294118 0.16862745098 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_5">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_5.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_6">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_6.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.909803921569 0.760784313725 0.101960784314 1</ambient>
+            <diffuse>0.909803921569 0.760784313725 0.101960784314 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_6">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_6.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_7">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_7.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.78431372549 0.8 0.823529411765 1</ambient>
+            <diffuse>0.78431372549 0.8 0.823529411765 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_7">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_7.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_8">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_8.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.619607843137 0.639215686275 0.662745098039 1</ambient>
+            <diffuse>0.619607843137 0.639215686275 0.662745098039 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_8">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_8.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_9">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_9.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.23137254902 0.239215686275 0.254901960784 1</ambient>
+            <diffuse>0.23137254902 0.239215686275 0.254901960784 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_9">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_9.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_10">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_10.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.921568627451 0.913725490196 0.886274509804 1</ambient>
+            <diffuse>0.921568627451 0.913725490196 0.886274509804 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_10">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_10.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_11">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_11.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.823529411765 0.639215686275 0.227450980392 1</ambient>
+            <diffuse>0.823529411765 0.639215686275 0.227450980392 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_11">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_11.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_12">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_12.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.662745098039 0.690196078431 0.721568627451 1</ambient>
+            <diffuse>0.662745098039 0.690196078431 0.721568627451 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_12">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_12.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_13">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_13.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.121568627451 0.309803921569 0.658823529412 1</ambient>
+            <diffuse>0.121568627451 0.309803921569 0.658823529412 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_13">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_13.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_14">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_14.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.776470588235 0.156862745098 0.156862745098 1</ambient>
+            <diffuse>0.776470588235 0.156862745098 0.156862745098 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_14">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_14.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_15">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_15.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.137254901961 0.137254901961 0.137254901961 1</ambient>
+            <diffuse>0.137254901961 0.137254901961 0.137254901961 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_15">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_15.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_16">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_16.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.941176470588 0.76862745098 0.0980392156863 1</ambient>
+            <diffuse>0.941176470588 0.76862745098 0.0980392156863 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_16">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_16.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_17">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_17.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.164705882353 0.164705882353 0.164705882353 1</ambient>
+            <diffuse>0.164705882353 0.164705882353 0.164705882353 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_17">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_17.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_18">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_18.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.113725490196 0.41568627451 0.227450980392 1</ambient>
+            <diffuse>0.113725490196 0.41568627451 0.227450980392 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_18">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_18.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_19">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_19.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.764705882353 0.780392156863 0.8 1</ambient>
+            <diffuse>0.764705882353 0.780392156863 0.8 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_19">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_19.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_20">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_20.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.149019607843 0.156862745098 0.16862745098 1</ambient>
+            <diffuse>0.149019607843 0.156862745098 0.16862745098 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_20">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_20.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_21">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_21.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.164705882353 0.38431372549 0.788235294118 1</ambient>
+            <diffuse>0.164705882353 0.38431372549 0.788235294118 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_21">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_21.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_22">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_22.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.227450980392 0.239215686275 0.258823529412 1</ambient>
+            <diffuse>0.227450980392 0.239215686275 0.258823529412 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_22">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_22.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_23">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_23.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.333333333333 0.345098039216 0.364705882353 1</ambient>
+            <diffuse>0.333333333333 0.345098039216 0.364705882353 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_23">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_23.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_24">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_24.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.235294117647 0.701960784314 0.443137254902 1</ambient>
+            <diffuse>0.235294117647 0.701960784314 0.443137254902 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_24">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_24.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_25">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_25.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.705882352941 0.721568627451 0.741176470588 1</ambient>
+            <diffuse>0.705882352941 0.721568627451 0.741176470588 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_25">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_25.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_26">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_26.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.176470588235 0.18431372549 0.2 1</ambient>
+            <diffuse>0.176470588235 0.18431372549 0.2 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_26">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_26.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_27">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_27.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.737254901961 0.752941176471 0.772549019608 1</ambient>
+            <diffuse>0.737254901961 0.752941176471 0.772549019608 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_27">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_27.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_28">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_28.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.356862745098 0.36862745098 0.388235294118 1</ambient>
+            <diffuse>0.356862745098 0.36862745098 0.388235294118 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_28">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_28.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_29">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_29.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.113725490196 0.117647058824 0.129411764706 1</ambient>
+            <diffuse>0.113725490196 0.117647058824 0.129411764706 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_29">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_29.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_30">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_30.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.117647058824 0.121568627451 0.133333333333 1</ambient>
+            <diffuse>0.117647058824 0.121568627451 0.133333333333 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_30">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_30.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_31">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_31.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.270588235294 0.282352941176 0.301960784314 1</ambient>
+            <diffuse>0.270588235294 0.282352941176 0.301960784314 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_31">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_31.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_32">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_32.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.0588235294118 0.0627450980392 0.0705882352941 1</ambient>
+            <diffuse>0.0588235294118 0.0627450980392 0.0705882352941 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_32">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_32.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_33">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_33.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.105882352941 0.141176470588 0.211764705882 1</ambient>
+            <diffuse>0.105882352941 0.141176470588 0.211764705882 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_33">
+          <geometry>
+            <mesh>
+              <uri>meshes/base_link_33.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <sensor name="imu" type="imu">
+          <pose>0 0 0.16375 0 0 0</pose>
+          <always_on>true</always_on>
+          <update_rate>400</update_rate>
+          <visualize>false</visualize>
+          <topic>imu/data</topic>
+          <gz_frame_id>imu_link</gz_frame_id>
+          <imu>
+            <angular_velocity>
+              <x>
+                <noise type="gaussian">
+                  <mean>0</mean>
+                  <stddev>0.0002</stddev>
+                </noise>
+              </x>
+              <y>
+                <noise type="gaussian">
+                  <mean>0</mean>
+                  <stddev>0.0002</stddev>
+                </noise>
+              </y>
+              <z>
+                <noise type="gaussian">
+                  <mean>0</mean>
+                  <stddev>0.0002</stddev>
+                </noise>
+              </z>
+            </angular_velocity>
+            <linear_acceleration>
+              <x>
+                <noise type="gaussian">
+                  <mean>0</mean>
+                  <stddev>0.017</stddev>
+                </noise>
+              </x>
+              <y>
+                <noise type="gaussian">
+                  <mean>0</mean>
+                  <stddev>0.017</stddev>
+                </noise>
+              </y>
+              <z>
+                <noise type="gaussian">
+                  <mean>0</mean>
+                  <stddev>0.017</stddev>
+                </noise>
+              </z>
+            </linear_acceleration>
+          </imu>
+        </sensor>
+        <sensor name="camera" type="rgbd_camera">
+          <pose>0.1108 0.0175 0.1989 0 0 0</pose>
+          <always_on>true</always_on>
+          <update_rate>30</update_rate>
+          <visualize>true</visualize>
+          <topic>camera</topic>
+          <gz_frame_id>camera_link</gz_frame_id>
+          <camera>
+            <horizontal_fov>1.51843644924</horizontal_fov>
+            <image>
+              <width>640</width>
+              <height>374</height>
+              <format>R8G8B8</format>
+            </image>
+            <clip>
+              <near>0.05</near>
+              <far>50</far>
+            </clip>
+            <depth_camera>
+              <clip>
+                <near>0.3</near>
+                <far>3</far>
+              </clip>
+            </depth_camera>
+            <noise>
+              <type>gaussian</type>
+              <mean>0</mean>
+              <stddev>0.007</stddev>
+            </noise>
+          </camera>
+        </sensor>
+      </link>
+      <link name="fl_hip">
+        <pose>0.0805 0.038 0.171 1.57079632679 0 -1.57079632679</pose>
+        <inertial>
+          <pose>0.00332659445662 -0.0127301932803 -0.0551287492353 0 0 0</pose>
+          <mass>0.0857918124895</mass>
+          <inertia>
+            <ixx>0.0000258703390651</ixx>
+            <ixy>1.50744055027e-7</ixy>
+            <ixz>-3.06264493533e-7</ixz>
+            <iyy>0.0000173569473266</iyy>
+            <iyz>8.15851946494e-8</iyz>
+            <izz>0.0000277770149439</izz>
+          </inertia>
+        </inertial>
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_hip_1.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 0.478431372549 0.101960784314 1</ambient>
+            <diffuse>1 0.478431372549 0.101960784314 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_hip_1.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_2">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_hip_2.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.125490196078 0.129411764706 0.141176470588 1</ambient>
+            <diffuse>0.125490196078 0.129411764706 0.141176470588 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_2">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_hip_2.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_3">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_hip_3.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.81568627451 0.188235294118 0.16862745098 1</ambient>
+            <diffuse>0.81568627451 0.188235294118 0.16862745098 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_3">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_hip_3.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_4">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_hip_4.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.909803921569 0.760784313725 0.101960784314 1</ambient>
+            <diffuse>0.909803921569 0.760784313725 0.101960784314 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_4">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_hip_4.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_5">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_hip_5.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.78431372549 0.8 0.823529411765 1</ambient>
+            <diffuse>0.78431372549 0.8 0.823529411765 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_5">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_hip_5.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_6">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_hip_6.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.619607843137 0.639215686275 0.662745098039 1</ambient>
+            <diffuse>0.619607843137 0.639215686275 0.662745098039 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_6">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_hip_6.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_7">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_hip_7.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.23137254902 0.239215686275 0.254901960784 1</ambient>
+            <diffuse>0.23137254902 0.239215686275 0.254901960784 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_7">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_hip_7.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_8">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_hip_8.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.921568627451 0.913725490196 0.886274509804 1</ambient>
+            <diffuse>0.921568627451 0.913725490196 0.886274509804 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_8">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_hip_8.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_9">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_hip_9.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.823529411765 0.639215686275 0.227450980392 1</ambient>
+            <diffuse>0.823529411765 0.639215686275 0.227450980392 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_9">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_hip_9.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+      </link>
+      <link name="fr_hip">
+        <pose>0.0805 -0.038 0.171 -1.57079632679 0 1.57079632679</pose>
+        <inertial>
+          <pose>0.00332659445662 0.0127301932803 -0.0551287492353 0 0 0</pose>
+          <mass>0.0857918124895</mass>
+          <inertia>
+            <ixx>0.0000258703390651</ixx>
+            <ixy>-1.50744055028e-7</ixy>
+            <ixz>-3.06264493533e-7</ixz>
+            <iyy>0.0000173569473266</iyy>
+            <iyz>-8.15851946495e-8</iyz>
+            <izz>0.0000277770149439</izz>
+          </inertia>
+        </inertial>
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_hip_1.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 0.478431372549 0.101960784314 1</ambient>
+            <diffuse>1 0.478431372549 0.101960784314 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_hip_1.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_2">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_hip_2.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.125490196078 0.129411764706 0.141176470588 1</ambient>
+            <diffuse>0.125490196078 0.129411764706 0.141176470588 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_2">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_hip_2.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_3">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_hip_3.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.81568627451 0.188235294118 0.16862745098 1</ambient>
+            <diffuse>0.81568627451 0.188235294118 0.16862745098 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_3">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_hip_3.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_4">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_hip_4.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.909803921569 0.760784313725 0.101960784314 1</ambient>
+            <diffuse>0.909803921569 0.760784313725 0.101960784314 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_4">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_hip_4.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_5">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_hip_5.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.78431372549 0.8 0.823529411765 1</ambient>
+            <diffuse>0.78431372549 0.8 0.823529411765 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_5">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_hip_5.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_6">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_hip_6.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.619607843137 0.639215686275 0.662745098039 1</ambient>
+            <diffuse>0.619607843137 0.639215686275 0.662745098039 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_6">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_hip_6.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_7">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_hip_7.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.23137254902 0.239215686275 0.254901960784 1</ambient>
+            <diffuse>0.23137254902 0.239215686275 0.254901960784 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_7">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_hip_7.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_8">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_hip_8.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.921568627451 0.913725490196 0.886274509804 1</ambient>
+            <diffuse>0.921568627451 0.913725490196 0.886274509804 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_8">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_hip_8.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_9">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_hip_9.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.823529411765 0.639215686275 0.227450980392 1</ambient>
+            <diffuse>0.823529411765 0.639215686275 0.227450980392 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_9">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_hip_9.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+      </link>
+      <link name="rl_hip">
+        <pose>-0.0805 0.038 0.171 -1.57079632679 0 -1.57079632679</pose>
+        <inertial>
+          <pose>0.00332659445662 0.0127301932803 -0.0551287492353 0 0 0</pose>
+          <mass>0.0857918124895</mass>
+          <inertia>
+            <ixx>0.0000258703390651</ixx>
+            <ixy>-1.50744055028e-7</ixy>
+            <ixz>-3.06264493533e-7</ixz>
+            <iyy>0.0000173569473266</iyy>
+            <iyz>-8.15851946495e-8</iyz>
+            <izz>0.0000277770149439</izz>
+          </inertia>
+        </inertial>
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_hip_1.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 0.478431372549 0.101960784314 1</ambient>
+            <diffuse>1 0.478431372549 0.101960784314 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_hip_1.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_2">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_hip_2.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.125490196078 0.129411764706 0.141176470588 1</ambient>
+            <diffuse>0.125490196078 0.129411764706 0.141176470588 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_2">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_hip_2.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_3">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_hip_3.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.81568627451 0.188235294118 0.16862745098 1</ambient>
+            <diffuse>0.81568627451 0.188235294118 0.16862745098 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_3">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_hip_3.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_4">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_hip_4.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.909803921569 0.760784313725 0.101960784314 1</ambient>
+            <diffuse>0.909803921569 0.760784313725 0.101960784314 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_4">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_hip_4.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_5">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_hip_5.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.78431372549 0.8 0.823529411765 1</ambient>
+            <diffuse>0.78431372549 0.8 0.823529411765 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_5">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_hip_5.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_6">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_hip_6.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.619607843137 0.639215686275 0.662745098039 1</ambient>
+            <diffuse>0.619607843137 0.639215686275 0.662745098039 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_6">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_hip_6.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_7">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_hip_7.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.23137254902 0.239215686275 0.254901960784 1</ambient>
+            <diffuse>0.23137254902 0.239215686275 0.254901960784 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_7">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_hip_7.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_8">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_hip_8.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.921568627451 0.913725490196 0.886274509804 1</ambient>
+            <diffuse>0.921568627451 0.913725490196 0.886274509804 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_8">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_hip_8.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_9">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_hip_9.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.823529411765 0.639215686275 0.227450980392 1</ambient>
+            <diffuse>0.823529411765 0.639215686275 0.227450980392 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_9">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_hip_9.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+      </link>
+      <link name="rr_hip">
+        <pose>-0.0805 -0.038 0.171 1.57079632679 0 1.57079632679</pose>
+        <inertial>
+          <pose>0.00332659445662 -0.0127301932803 -0.0551287492353 0 0 0</pose>
+          <mass>0.0857918124895</mass>
+          <inertia>
+            <ixx>0.0000258703390651</ixx>
+            <ixy>1.50744055027e-7</ixy>
+            <ixz>-3.06264493533e-7</ixz>
+            <iyy>0.0000173569473266</iyy>
+            <iyz>8.15851946494e-8</iyz>
+            <izz>0.0000277770149439</izz>
+          </inertia>
+        </inertial>
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_hip_1.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 0.478431372549 0.101960784314 1</ambient>
+            <diffuse>1 0.478431372549 0.101960784314 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_hip_1.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_2">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_hip_2.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.125490196078 0.129411764706 0.141176470588 1</ambient>
+            <diffuse>0.125490196078 0.129411764706 0.141176470588 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_2">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_hip_2.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_3">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_hip_3.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.81568627451 0.188235294118 0.16862745098 1</ambient>
+            <diffuse>0.81568627451 0.188235294118 0.16862745098 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_3">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_hip_3.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_4">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_hip_4.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.909803921569 0.760784313725 0.101960784314 1</ambient>
+            <diffuse>0.909803921569 0.760784313725 0.101960784314 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_4">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_hip_4.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_5">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_hip_5.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.78431372549 0.8 0.823529411765 1</ambient>
+            <diffuse>0.78431372549 0.8 0.823529411765 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_5">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_hip_5.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_6">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_hip_6.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.619607843137 0.639215686275 0.662745098039 1</ambient>
+            <diffuse>0.619607843137 0.639215686275 0.662745098039 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_6">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_hip_6.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_7">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_hip_7.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.23137254902 0.239215686275 0.254901960784 1</ambient>
+            <diffuse>0.23137254902 0.239215686275 0.254901960784 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_7">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_hip_7.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_8">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_hip_8.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.921568627451 0.913725490196 0.886274509804 1</ambient>
+            <diffuse>0.921568627451 0.913725490196 0.886274509804 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_8">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_hip_8.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_9">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_hip_9.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.823529411765 0.639215686275 0.227450980392 1</ambient>
+            <diffuse>0.823529411765 0.639215686275 0.227450980392 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_9">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_hip_9.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+      </link>
+      <link name="fl_thigh">
+        <pose>0.137 0.062 0.171 -1.57079632679 0 0</pose>
+        <inertial>
+          <pose>-0.0456053434577 0.0608071246103 -0.0167015071166 0 0 0</pose>
+          <mass>0.0915295777435</mass>
+          <inertia>
+            <ixx>0.0000638591110259</ixx>
+            <ixy>0.0000334325910436</ixy>
+            <ixz>-0.00000823355848344</ixz>
+            <iyy>0.0000443567662505</iyy>
+            <iyz>0.0000109780779779</iyz>
+            <izz>0.00008383700891</izz>
+          </inertia>
+        </inertial>
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_thigh_1.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 0.478431372549 0.101960784314 1</ambient>
+            <diffuse>1 0.478431372549 0.101960784314 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_thigh_1.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_2">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_thigh_2.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.125490196078 0.129411764706 0.141176470588 1</ambient>
+            <diffuse>0.125490196078 0.129411764706 0.141176470588 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_2">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_thigh_2.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_3">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_thigh_3.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.81568627451 0.188235294118 0.16862745098 1</ambient>
+            <diffuse>0.81568627451 0.188235294118 0.16862745098 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_3">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_thigh_3.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_4">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_thigh_4.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.909803921569 0.760784313725 0.101960784314 1</ambient>
+            <diffuse>0.909803921569 0.760784313725 0.101960784314 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_4">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_thigh_4.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_5">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_thigh_5.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.78431372549 0.8 0.823529411765 1</ambient>
+            <diffuse>0.78431372549 0.8 0.823529411765 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_5">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_thigh_5.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_6">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_thigh_6.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.619607843137 0.639215686275 0.662745098039 1</ambient>
+            <diffuse>0.619607843137 0.639215686275 0.662745098039 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_6">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_thigh_6.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_7">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_thigh_7.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.23137254902 0.239215686275 0.254901960784 1</ambient>
+            <diffuse>0.23137254902 0.239215686275 0.254901960784 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_7">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_thigh_7.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_8">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_thigh_8.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.921568627451 0.913725490196 0.886274509804 1</ambient>
+            <diffuse>0.921568627451 0.913725490196 0.886274509804 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_8">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_thigh_8.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_9">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_thigh_9.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.823529411765 0.639215686275 0.227450980392 1</ambient>
+            <diffuse>0.823529411765 0.639215686275 0.227450980392 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_9">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_thigh_9.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+      </link>
+      <link name="fr_thigh">
+        <pose>0.137 -0.062 0.171 1.57079632679 0 0</pose>
+        <inertial>
+          <pose>-0.0456053434577 -0.0608071246103 -0.0167015071166 0 0 0</pose>
+          <mass>0.0915295777435</mass>
+          <inertia>
+            <ixx>0.0000638591110259</ixx>
+            <ixy>-0.0000334325910436</ixy>
+            <ixz>-0.00000823355848344</ixz>
+            <iyy>0.0000443567662505</iyy>
+            <iyz>-0.0000109780779779</iyz>
+            <izz>0.00008383700891</izz>
+          </inertia>
+        </inertial>
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_thigh_1.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 0.478431372549 0.101960784314 1</ambient>
+            <diffuse>1 0.478431372549 0.101960784314 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_thigh_1.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_2">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_thigh_2.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.125490196078 0.129411764706 0.141176470588 1</ambient>
+            <diffuse>0.125490196078 0.129411764706 0.141176470588 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_2">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_thigh_2.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_3">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_thigh_3.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.81568627451 0.188235294118 0.16862745098 1</ambient>
+            <diffuse>0.81568627451 0.188235294118 0.16862745098 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_3">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_thigh_3.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_4">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_thigh_4.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.909803921569 0.760784313725 0.101960784314 1</ambient>
+            <diffuse>0.909803921569 0.760784313725 0.101960784314 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_4">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_thigh_4.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_5">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_thigh_5.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.78431372549 0.8 0.823529411765 1</ambient>
+            <diffuse>0.78431372549 0.8 0.823529411765 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_5">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_thigh_5.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_6">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_thigh_6.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.619607843137 0.639215686275 0.662745098039 1</ambient>
+            <diffuse>0.619607843137 0.639215686275 0.662745098039 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_6">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_thigh_6.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_7">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_thigh_7.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.23137254902 0.239215686275 0.254901960784 1</ambient>
+            <diffuse>0.23137254902 0.239215686275 0.254901960784 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_7">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_thigh_7.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_8">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_thigh_8.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.921568627451 0.913725490196 0.886274509804 1</ambient>
+            <diffuse>0.921568627451 0.913725490196 0.886274509804 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_8">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_thigh_8.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_9">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_thigh_9.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.823529411765 0.639215686275 0.227450980392 1</ambient>
+            <diffuse>0.823529411765 0.639215686275 0.227450980392 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_9">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_thigh_9.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+      </link>
+      <link name="rl_thigh">
+        <pose>-0.137 0.062 0.171 1.57079632679 0 -3.14159265359</pose>
+        <inertial>
+          <pose>-0.0456053434577 -0.0608071246103 -0.0167015071166 0 0 0</pose>
+          <mass>0.0915295777435</mass>
+          <inertia>
+            <ixx>0.0000638591110259</ixx>
+            <ixy>-0.0000334325910436</ixy>
+            <ixz>-0.00000823355848344</ixz>
+            <iyy>0.0000443567662505</iyy>
+            <iyz>-0.0000109780779779</iyz>
+            <izz>0.00008383700891</izz>
+          </inertia>
+        </inertial>
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_thigh_1.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 0.478431372549 0.101960784314 1</ambient>
+            <diffuse>1 0.478431372549 0.101960784314 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_thigh_1.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_2">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_thigh_2.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.125490196078 0.129411764706 0.141176470588 1</ambient>
+            <diffuse>0.125490196078 0.129411764706 0.141176470588 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_2">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_thigh_2.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_3">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_thigh_3.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.81568627451 0.188235294118 0.16862745098 1</ambient>
+            <diffuse>0.81568627451 0.188235294118 0.16862745098 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_3">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_thigh_3.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_4">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_thigh_4.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.909803921569 0.760784313725 0.101960784314 1</ambient>
+            <diffuse>0.909803921569 0.760784313725 0.101960784314 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_4">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_thigh_4.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_5">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_thigh_5.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.78431372549 0.8 0.823529411765 1</ambient>
+            <diffuse>0.78431372549 0.8 0.823529411765 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_5">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_thigh_5.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_6">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_thigh_6.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.619607843137 0.639215686275 0.662745098039 1</ambient>
+            <diffuse>0.619607843137 0.639215686275 0.662745098039 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_6">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_thigh_6.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_7">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_thigh_7.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.23137254902 0.239215686275 0.254901960784 1</ambient>
+            <diffuse>0.23137254902 0.239215686275 0.254901960784 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_7">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_thigh_7.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_8">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_thigh_8.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.921568627451 0.913725490196 0.886274509804 1</ambient>
+            <diffuse>0.921568627451 0.913725490196 0.886274509804 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_8">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_thigh_8.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_9">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_thigh_9.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.823529411765 0.639215686275 0.227450980392 1</ambient>
+            <diffuse>0.823529411765 0.639215686275 0.227450980392 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_9">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_thigh_9.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+      </link>
+      <link name="rr_thigh">
+        <pose>-0.137 -0.062 0.171 -1.57079632679 0 3.14159265359</pose>
+        <inertial>
+          <pose>-0.0456053434577 0.0608071246103 -0.0167015071166 0 0 0</pose>
+          <mass>0.0915295777435</mass>
+          <inertia>
+            <ixx>0.0000638591110259</ixx>
+            <ixy>0.0000334325910436</ixy>
+            <ixz>-0.00000823355848344</ixz>
+            <iyy>0.0000443567662505</iyy>
+            <iyz>0.0000109780779779</iyz>
+            <izz>0.00008383700891</izz>
+          </inertia>
+        </inertial>
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_thigh_1.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 0.478431372549 0.101960784314 1</ambient>
+            <diffuse>1 0.478431372549 0.101960784314 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_thigh_1.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_2">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_thigh_2.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.125490196078 0.129411764706 0.141176470588 1</ambient>
+            <diffuse>0.125490196078 0.129411764706 0.141176470588 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_2">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_thigh_2.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_3">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_thigh_3.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.81568627451 0.188235294118 0.16862745098 1</ambient>
+            <diffuse>0.81568627451 0.188235294118 0.16862745098 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_3">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_thigh_3.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_4">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_thigh_4.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.909803921569 0.760784313725 0.101960784314 1</ambient>
+            <diffuse>0.909803921569 0.760784313725 0.101960784314 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_4">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_thigh_4.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_5">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_thigh_5.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.78431372549 0.8 0.823529411765 1</ambient>
+            <diffuse>0.78431372549 0.8 0.823529411765 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_5">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_thigh_5.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_6">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_thigh_6.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.619607843137 0.639215686275 0.662745098039 1</ambient>
+            <diffuse>0.619607843137 0.639215686275 0.662745098039 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_6">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_thigh_6.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_7">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_thigh_7.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.23137254902 0.239215686275 0.254901960784 1</ambient>
+            <diffuse>0.23137254902 0.239215686275 0.254901960784 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_7">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_thigh_7.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_8">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_thigh_8.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.921568627451 0.913725490196 0.886274509804 1</ambient>
+            <diffuse>0.921568627451 0.913725490196 0.886274509804 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_8">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_thigh_8.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_9">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_thigh_9.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.823529411765 0.639215686275 0.227450980392 1</ambient>
+            <diffuse>0.823529411765 0.639215686275 0.227450980392 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_9">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_thigh_9.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+      </link>
+      <link name="fl_shin">
+        <pose>0.077 0.069 0.091 -1.57079632679 0 0</pose>
+        <inertial>
+          <pose>0.0342240319376 0.0456320425857 -0.00332407656535 0 0 0</pose>
+          <mass>0.0230571793046</mass>
+          <inertia>
+            <ixx>0.0000228837265487</ixx>
+            <ixy>-0.0000162000543801</ixy>
+            <ixz>-2.43545836741e-7</ixz>
+            <iyy>0.0000134336948241</iyy>
+            <iyz>-3.24727782362e-7</iyz>
+            <izz>0.0000358176890524</izz>
+          </inertia>
+        </inertial>
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_shin_1.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.113725490196 0.117647058824 0.125490196078 1</ambient>
+            <diffuse>0.113725490196 0.117647058824 0.125490196078 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_shin_1.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_2">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_shin_2.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 0.478431372549 0.101960784314 1</ambient>
+            <diffuse>1 0.478431372549 0.101960784314 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_2">
+          <geometry>
+            <mesh>
+              <uri>meshes/fl_shin_2.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+      </link>
+      <link name="fr_shin">
+        <pose>0.077 -0.069 0.091 1.57079632679 0 0</pose>
+        <inertial>
+          <pose>0.0342240319376 -0.0456320425857 -0.00332407657079 0 0 0</pose>
+          <mass>0.0230571793046</mass>
+          <inertia>
+            <ixx>0.0000228837265486</ixx>
+            <ixy>0.0000162000543801</ixy>
+            <ixz>-2.43545833443e-7</ixz>
+            <iyy>0.000013433694824</iyy>
+            <iyz>3.24727777917e-7</iyz>
+            <izz>0.0000358176890524</izz>
+          </inertia>
+        </inertial>
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_shin_1.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.113725490196 0.117647058824 0.125490196078 1</ambient>
+            <diffuse>0.113725490196 0.117647058824 0.125490196078 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_shin_1.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_2">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_shin_2.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 0.478431372549 0.101960784314 1</ambient>
+            <diffuse>1 0.478431372549 0.101960784314 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_2">
+          <geometry>
+            <mesh>
+              <uri>meshes/fr_shin_2.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+      </link>
+      <link name="rl_shin">
+        <pose>-0.077 0.069 0.091 1.57079632679 0 -3.14159265359</pose>
+        <inertial>
+          <pose>0.0342240319376 -0.0456320425857 -0.00332407657079 0 0 0</pose>
+          <mass>0.0230571793046</mass>
+          <inertia>
+            <ixx>0.0000228837265486</ixx>
+            <ixy>0.0000162000543801</ixy>
+            <ixz>-2.43545833443e-7</ixz>
+            <iyy>0.000013433694824</iyy>
+            <iyz>3.24727777917e-7</iyz>
+            <izz>0.0000358176890524</izz>
+          </inertia>
+        </inertial>
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_shin_1.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.113725490196 0.117647058824 0.125490196078 1</ambient>
+            <diffuse>0.113725490196 0.117647058824 0.125490196078 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_shin_1.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_2">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_shin_2.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 0.478431372549 0.101960784314 1</ambient>
+            <diffuse>1 0.478431372549 0.101960784314 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_2">
+          <geometry>
+            <mesh>
+              <uri>meshes/rl_shin_2.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+      </link>
+      <link name="rr_shin">
+        <pose>-0.077 -0.069 0.091 -1.57079632679 0 3.14159265359</pose>
+        <inertial>
+          <pose>0.0342240319376 0.0456320425857 -0.00332407656535 0 0 0</pose>
+          <mass>0.0230571793046</mass>
+          <inertia>
+            <ixx>0.0000228837265487</ixx>
+            <ixy>-0.0000162000543801</ixy>
+            <ixz>-2.43545836741e-7</ixz>
+            <iyy>0.0000134336948241</iyy>
+            <iyz>-3.24727782362e-7</iyz>
+            <izz>0.0000358176890524</izz>
+          </inertia>
+        </inertial>
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_shin_1.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.113725490196 0.117647058824 0.125490196078 1</ambient>
+            <diffuse>0.113725490196 0.117647058824 0.125490196078 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_shin_1.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual_2">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_shin_2.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 0.478431372549 0.101960784314 1</ambient>
+            <diffuse>1 0.478431372549 0.101960784314 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision_2">
+          <geometry>
+            <mesh>
+              <uri>meshes/rr_shin_2.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+      </link>
+      <frame name="imu_link" attached_to="base_link">
+        <pose relative_to="base_link">0 0 0.16375 0 0 0</pose>
+      </frame>
+      <frame name="camera_link" attached_to="base_link">
+        <pose relative_to="base_link">0.1108 0.0175 0.1989 0 0 0</pose>
+      </frame>
+      <frame name="camera_optical_frame" attached_to="camera_link">
+        <pose relative_to="camera_link">0 0 0 -1.57079632679 0 -1.57079632679</pose>
+      </frame>
+      <joint name="fl_hip_roll" type="revolute">
+        <parent>base_link</parent>
+        <child>fl_hip</child>
+        <axis>
+          <xyz>0 0 1</xyz>
+          <limit>
+            <lower>-0.610865238198</lower>
+            <upper>0.349065850399</upper>
+            <effort>2.9</effort>
+            <velocity>4.7</velocity>
+          </limit>
+        </axis>
+      </joint>
+      <joint name="fr_hip_roll" type="revolute">
+        <parent>base_link</parent>
+        <child>fr_hip</child>
+        <axis>
+          <xyz>0 0 1</xyz>
+          <limit>
+            <lower>-0.349065850399</lower>
+            <upper>0.610865238198</upper>
+            <effort>2.9</effort>
+            <velocity>4.7</velocity>
+          </limit>
+        </axis>
+      </joint>
+      <joint name="rl_hip_roll" type="revolute">
+        <parent>base_link</parent>
+        <child>rl_hip</child>
+        <axis>
+          <xyz>0 0 1</xyz>
+          <limit>
+            <lower>-0.349065850399</lower>
+            <upper>0.610865238198</upper>
+            <effort>2.9</effort>
+            <velocity>4.7</velocity>
+          </limit>
+        </axis>
+      </joint>
+      <joint name="rr_hip_roll" type="revolute">
+        <parent>base_link</parent>
+        <child>rr_hip</child>
+        <axis>
+          <xyz>0 0 1</xyz>
+          <limit>
+            <lower>-0.610865238198</lower>
+            <upper>0.349065850399</upper>
+            <effort>2.9</effort>
+            <velocity>4.7</velocity>
+          </limit>
+        </axis>
+      </joint>
+      <joint name="fl_hip_pitch" type="revolute">
+        <parent>fl_hip</parent>
+        <child>fl_thigh</child>
+        <axis>
+          <xyz>0 0 1</xyz>
+          <limit>
+            <lower>-1.74532925199</lower>
+            <upper>0.436332312999</upper>
+            <effort>2.9</effort>
+            <velocity>4.7</velocity>
+          </limit>
+        </axis>
+      </joint>
+      <joint name="fr_hip_pitch" type="revolute">
+        <parent>fr_hip</parent>
+        <child>fr_thigh</child>
+        <axis>
+          <xyz>0 0 1</xyz>
+          <limit>
+            <lower>-0.436332312999</lower>
+            <upper>1.74532925199</upper>
+            <effort>2.9</effort>
+            <velocity>4.7</velocity>
+          </limit>
+        </axis>
+      </joint>
+      <joint name="rl_hip_pitch" type="revolute">
+        <parent>rl_hip</parent>
+        <child>rl_thigh</child>
+        <axis>
+          <xyz>0 0 1</xyz>
+          <limit>
+            <lower>-0.436332312999</lower>
+            <upper>1.74532925199</upper>
+            <effort>2.9</effort>
+            <velocity>4.7</velocity>
+          </limit>
+        </axis>
+      </joint>
+      <joint name="rr_hip_pitch" type="revolute">
+        <parent>rr_hip</parent>
+        <child>rr_thigh</child>
+        <axis>
+          <xyz>0 0 1</xyz>
+          <limit>
+            <lower>-1.74532925199</lower>
+            <upper>0.436332312999</upper>
+            <effort>2.9</effort>
+            <velocity>4.7</velocity>
+          </limit>
+        </axis>
+      </joint>
+      <joint name="fl_knee" type="revolute">
+        <parent>fl_thigh</parent>
+        <child>fl_shin</child>
+        <axis>
+          <xyz>0 0 1</xyz>
+          <limit>
+            <lower>-1.4835298642</lower>
+            <upper>1.2217304764</upper>
+            <effort>2.9</effort>
+            <velocity>4.7</velocity>
+          </limit>
+        </axis>
+      </joint>
+      <joint name="fr_knee" type="revolute">
+        <parent>fr_thigh</parent>
+        <child>fr_shin</child>
+        <axis>
+          <xyz>0 0 1</xyz>
+          <limit>
+            <lower>-1.2217304764</lower>
+            <upper>1.4835298642</upper>
+            <effort>2.9</effort>
+            <velocity>4.7</velocity>
+          </limit>
+        </axis>
+      </joint>
+      <joint name="rl_knee" type="revolute">
+        <parent>rl_thigh</parent>
+        <child>rl_shin</child>
+        <axis>
+          <xyz>0 0 1</xyz>
+          <limit>
+            <lower>-1.2217304764</lower>
+            <upper>1.4835298642</upper>
+            <effort>2.9</effort>
+            <velocity>4.7</velocity>
+          </limit>
+        </axis>
+      </joint>
+      <joint name="rr_knee" type="revolute">
+        <parent>rr_thigh</parent>
+        <child>rr_shin</child>
+        <axis>
+          <xyz>0 0 1</xyz>
+          <limit>
+            <lower>-1.4835298642</lower>
+            <upper>1.2217304764</upper>
+            <effort>2.9</effort>
+            <velocity>4.7</velocity>
+          </limit>
+        </axis>
+      </joint>
+      <plugin filename="gz-sim-joint-state-publisher-system" name="gz::sim::systems::JointStatePublisher"/>
+      <plugin filename="gz-sim-joint-position-controller-system" name="gz::sim::systems::JointPositionController">
+        <joint_name>fl_hip_roll</joint_name>
+        <topic>/model/robot_dog/joint/fl_hip_roll/0/cmd_pos</topic>
+        <use_velocity_commands>true</use_velocity_commands>
+        <cmd_max>4.23</cmd_max>
+        <cmd_min>-4.23</cmd_min>
+      </plugin>
+      <plugin filename="gz-sim-joint-position-controller-system" name="gz::sim::systems::JointPositionController">
+        <joint_name>fr_hip_roll</joint_name>
+        <topic>/model/robot_dog/joint/fr_hip_roll/0/cmd_pos</topic>
+        <use_velocity_commands>true</use_velocity_commands>
+        <cmd_max>4.23</cmd_max>
+        <cmd_min>-4.23</cmd_min>
+      </plugin>
+      <plugin filename="gz-sim-joint-position-controller-system" name="gz::sim::systems::JointPositionController">
+        <joint_name>rl_hip_roll</joint_name>
+        <topic>/model/robot_dog/joint/rl_hip_roll/0/cmd_pos</topic>
+        <use_velocity_commands>true</use_velocity_commands>
+        <cmd_max>4.23</cmd_max>
+        <cmd_min>-4.23</cmd_min>
+      </plugin>
+      <plugin filename="gz-sim-joint-position-controller-system" name="gz::sim::systems::JointPositionController">
+        <joint_name>rr_hip_roll</joint_name>
+        <topic>/model/robot_dog/joint/rr_hip_roll/0/cmd_pos</topic>
+        <use_velocity_commands>true</use_velocity_commands>
+        <cmd_max>4.23</cmd_max>
+        <cmd_min>-4.23</cmd_min>
+      </plugin>
+      <plugin filename="gz-sim-joint-position-controller-system" name="gz::sim::systems::JointPositionController">
+        <joint_name>fl_hip_pitch</joint_name>
+        <topic>/model/robot_dog/joint/fl_hip_pitch/0/cmd_pos</topic>
+        <use_velocity_commands>true</use_velocity_commands>
+        <cmd_max>4.23</cmd_max>
+        <cmd_min>-4.23</cmd_min>
+      </plugin>
+      <plugin filename="gz-sim-joint-position-controller-system" name="gz::sim::systems::JointPositionController">
+        <joint_name>fr_hip_pitch</joint_name>
+        <topic>/model/robot_dog/joint/fr_hip_pitch/0/cmd_pos</topic>
+        <use_velocity_commands>true</use_velocity_commands>
+        <cmd_max>4.23</cmd_max>
+        <cmd_min>-4.23</cmd_min>
+      </plugin>
+      <plugin filename="gz-sim-joint-position-controller-system" name="gz::sim::systems::JointPositionController">
+        <joint_name>rl_hip_pitch</joint_name>
+        <topic>/model/robot_dog/joint/rl_hip_pitch/0/cmd_pos</topic>
+        <use_velocity_commands>true</use_velocity_commands>
+        <cmd_max>4.23</cmd_max>
+        <cmd_min>-4.23</cmd_min>
+      </plugin>
+      <plugin filename="gz-sim-joint-position-controller-system" name="gz::sim::systems::JointPositionController">
+        <joint_name>rr_hip_pitch</joint_name>
+        <topic>/model/robot_dog/joint/rr_hip_pitch/0/cmd_pos</topic>
+        <use_velocity_commands>true</use_velocity_commands>
+        <cmd_max>4.23</cmd_max>
+        <cmd_min>-4.23</cmd_min>
+      </plugin>
+      <plugin filename="gz-sim-joint-position-controller-system" name="gz::sim::systems::JointPositionController">
+        <joint_name>fl_knee</joint_name>
+        <topic>/model/robot_dog/joint/fl_knee/0/cmd_pos</topic>
+        <use_velocity_commands>true</use_velocity_commands>
+        <cmd_max>4.23</cmd_max>
+        <cmd_min>-4.23</cmd_min>
+      </plugin>
+      <plugin filename="gz-sim-joint-position-controller-system" name="gz::sim::systems::JointPositionController">
+        <joint_name>fr_knee</joint_name>
+        <topic>/model/robot_dog/joint/fr_knee/0/cmd_pos</topic>
+        <use_velocity_commands>true</use_velocity_commands>
+        <cmd_max>4.23</cmd_max>
+        <cmd_min>-4.23</cmd_min>
+      </plugin>
+      <plugin filename="gz-sim-joint-position-controller-system" name="gz::sim::systems::JointPositionController">
+        <joint_name>rl_knee</joint_name>
+        <topic>/model/robot_dog/joint/rl_knee/0/cmd_pos</topic>
+        <use_velocity_commands>true</use_velocity_commands>
+        <cmd_max>4.23</cmd_max>
+        <cmd_min>-4.23</cmd_min>
+      </plugin>
+      <plugin filename="gz-sim-joint-position-controller-system" name="gz::sim::systems::JointPositionController">
+        <joint_name>rr_knee</joint_name>
+        <topic>/model/robot_dog/joint/rr_knee/0/cmd_pos</topic>
+        <use_velocity_commands>true</use_velocity_commands>
+        <cmd_max>4.23</cmd_max>
+        <cmd_min>-4.23</cmd_min>
+      </plugin>
+    </model>
+  </world>
+</sdf>

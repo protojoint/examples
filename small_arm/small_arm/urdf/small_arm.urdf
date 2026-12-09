@@ -1,0 +1,105 @@
+<?xml version="1.0"?>
+<!-- small_arm, exported from ProtoJoint. Units: meters, radians, kilograms, kg*m^2. Each link's frame is its joint's frame; the meshes are in it. -->
+<robot name="small_arm">
+  <material name="color_6f9fe0">
+    <color rgba="0.435294117647 0.623529411765 0.878431372549 1"/>
+  </material>
+  <material name="color_ff8c1a">
+    <color rgba="1 0.549019607843 0.101960784314 1"/>
+  </material>
+  <material name="color_eef2f6">
+    <color rgba="0.933333333333 0.949019607843 0.964705882353 1"/>
+  </material>
+  <link name="small_arm">
+    <inertial>
+      <origin xyz="0 0 0.01" rpy="0 0 0"/>
+      <mass value="0.83126541614"/>
+      <inertia ixx="0.00104600898198" ixy="0" ixz="0" iyy="0.00104600898198" iyz="0" izz="0.00203660026954"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://small_arm/meshes/small_arm.stl"/>
+      </geometry>
+      <material name="color_6f9fe0"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://small_arm/meshes/small_arm.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="shoulder">
+    <inertial>
+      <origin xyz="0 0 0.0593057115521" rpy="0 0 0"/>
+      <mass value="0.302987965197"/>
+      <inertia ixx="0.000316333567475" ixy="0" ixz="0" iyy="0.000314935835204" iyz="0" izz="0.00012764271777"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://small_arm/meshes/shoulder.stl"/>
+      </geometry>
+      <material name="color_ff8c1a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://small_arm/meshes/shoulder.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="upper_arm">
+    <inertial>
+      <origin xyz="0 0.07 -0.01" rpy="0 0 0"/>
+      <mass value="0.279385487763"/>
+      <inertia ixx="0.00073667180902" ixy="0" ixz="0" iyy="0.000031072918982" iyz="0" izz="0.000749119028818"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://small_arm/meshes/upper_arm.stl"/>
+      </geometry>
+      <material name="color_eef2f6"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://small_arm/meshes/upper_arm.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="shoulder_pan" type="revolute">
+    <parent link="small_arm"/>
+    <child link="shoulder"/>
+    <origin xyz="0 0 0.01" rpy="0 0 -1.57079632679"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-2.61799387799" upper="2.61799387799" effort="10" velocity="2"/>
+  </joint>
+  <joint name="shoulder_lift" type="revolute">
+    <parent link="shoulder"/>
+    <child link="upper_arm"/>
+    <origin xyz="0.045 0 0.09" rpy="0 1.57079632679 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-0.523598775598" upper="2.09439510239" effort="10" velocity="2"/>
+  </joint>
+  <!-- Gazebo: the joint states published, every joint held and moved by a position servo (launch/gazebo.launch.py bridges their topics) -->
+  <gazebo>
+    <plugin filename="gz-sim-joint-state-publisher-system" name="gz::sim::systems::JointStatePublisher"/>
+    <plugin filename="gz-sim-joint-position-controller-system" name="gz::sim::systems::JointPositionController">
+      <joint_name>shoulder_pan</joint_name>
+      <topic>/model/small_arm/joint/shoulder_pan/0/cmd_pos</topic>
+      <use_velocity_commands>true</use_velocity_commands>
+      <cmd_max>1.8</cmd_max>
+      <cmd_min>-1.8</cmd_min>
+    </plugin>
+    <plugin filename="gz-sim-joint-position-controller-system" name="gz::sim::systems::JointPositionController">
+      <joint_name>shoulder_lift</joint_name>
+      <topic>/model/small_arm/joint/shoulder_lift/0/cmd_pos</topic>
+      <use_velocity_commands>true</use_velocity_commands>
+      <cmd_max>1.8</cmd_max>
+      <cmd_min>-1.8</cmd_min>
+    </plugin>
+  </gazebo>
+</robot>

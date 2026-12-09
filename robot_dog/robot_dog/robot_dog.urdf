@@ -1,0 +1,1852 @@
+<?xml version="1.0"?>
+<!-- robot_dog, exported from ProtoJoint. Units: meters, radians, kilograms, kg*m^2. Each link's frame is its joint's frame; the meshes are in it. -->
+<robot name="robot_dog">
+  <material name="color_2f3237">
+    <color rgba="0.18431372549 0.196078431373 0.21568627451 1"/>
+  </material>
+  <material name="color_c9ced4">
+    <color rgba="0.788235294118 0.807843137255 0.83137254902 1"/>
+  </material>
+  <material name="color_ff7a1a">
+    <color rgba="1 0.478431372549 0.101960784314 1"/>
+  </material>
+  <material name="color_202124">
+    <color rgba="0.125490196078 0.129411764706 0.141176470588 1"/>
+  </material>
+  <material name="color_d0302b">
+    <color rgba="0.81568627451 0.188235294118 0.16862745098 1"/>
+  </material>
+  <material name="color_e8c21a">
+    <color rgba="0.909803921569 0.760784313725 0.101960784314 1"/>
+  </material>
+  <material name="color_c8ccd2">
+    <color rgba="0.78431372549 0.8 0.823529411765 1"/>
+  </material>
+  <material name="color_9ea3a9">
+    <color rgba="0.619607843137 0.639215686275 0.662745098039 1"/>
+  </material>
+  <material name="color_3b3d41">
+    <color rgba="0.23137254902 0.239215686275 0.254901960784 1"/>
+  </material>
+  <material name="color_ebe9e2">
+    <color rgba="0.921568627451 0.913725490196 0.886274509804 1"/>
+  </material>
+  <material name="color_d2a33a">
+    <color rgba="0.823529411765 0.639215686275 0.227450980392 1"/>
+  </material>
+  <material name="color_a9b0b8">
+    <color rgba="0.662745098039 0.690196078431 0.721568627451 1"/>
+  </material>
+  <material name="color_1f4fa8">
+    <color rgba="0.121568627451 0.309803921569 0.658823529412 1"/>
+  </material>
+  <material name="color_c62828">
+    <color rgba="0.776470588235 0.156862745098 0.156862745098 1"/>
+  </material>
+  <material name="color_232323">
+    <color rgba="0.137254901961 0.137254901961 0.137254901961 1"/>
+  </material>
+  <material name="color_f0c419">
+    <color rgba="0.941176470588 0.76862745098 0.0980392156863 1"/>
+  </material>
+  <material name="color_2a2a2a">
+    <color rgba="0.164705882353 0.164705882353 0.164705882353 1"/>
+  </material>
+  <material name="color_1d6a3a">
+    <color rgba="0.113725490196 0.41568627451 0.227450980392 1"/>
+  </material>
+  <material name="color_c3c7cc">
+    <color rgba="0.764705882353 0.780392156863 0.8 1"/>
+  </material>
+  <material name="color_26282b">
+    <color rgba="0.149019607843 0.156862745098 0.16862745098 1"/>
+  </material>
+  <material name="color_2a62c9">
+    <color rgba="0.164705882353 0.38431372549 0.788235294118 1"/>
+  </material>
+  <material name="color_3a3d42">
+    <color rgba="0.227450980392 0.239215686275 0.258823529412 1"/>
+  </material>
+  <material name="color_55585d">
+    <color rgba="0.333333333333 0.345098039216 0.364705882353 1"/>
+  </material>
+  <material name="color_3cb371">
+    <color rgba="0.235294117647 0.701960784314 0.443137254902 1"/>
+  </material>
+  <material name="color_b4b8bd">
+    <color rgba="0.705882352941 0.721568627451 0.741176470588 1"/>
+  </material>
+  <material name="color_2d2f33">
+    <color rgba="0.176470588235 0.18431372549 0.2 1"/>
+  </material>
+  <material name="color_bcc0c5">
+    <color rgba="0.737254901961 0.752941176471 0.772549019608 1"/>
+  </material>
+  <material name="color_5b5e63">
+    <color rgba="0.356862745098 0.36862745098 0.388235294118 1"/>
+  </material>
+  <material name="color_1d1e21">
+    <color rgba="0.113725490196 0.117647058824 0.129411764706 1"/>
+  </material>
+  <material name="color_1e1f22">
+    <color rgba="0.117647058824 0.121568627451 0.133333333333 1"/>
+  </material>
+  <material name="color_45484d">
+    <color rgba="0.270588235294 0.282352941176 0.301960784314 1"/>
+  </material>
+  <material name="color_0f1012">
+    <color rgba="0.0588235294118 0.0627450980392 0.0705882352941 1"/>
+  </material>
+  <material name="color_1b2436">
+    <color rgba="0.105882352941 0.141176470588 0.211764705882 1"/>
+  </material>
+  <material name="color_1d1e20">
+    <color rgba="0.113725490196 0.117647058824 0.125490196078 1"/>
+  </material>
+  <link name="base_link">
+    <inertial>
+      <origin xyz="0.00980691045127 0.0000036576392751 0.168542583023" rpy="0 0 0"/>
+      <mass value="0.742675895784"/>
+      <inertia ixx="0.00073268859068" ixy="-9.92417743333e-7" ixz="-0.000153586953754" iyy="0.00450669360238" iyz="-9.98876145129e-7" izz="0.00466484193695"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_1.stl"/>
+      </geometry>
+      <material name="color_2f3237"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_1.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_2.stl"/>
+      </geometry>
+      <material name="color_c9ced4"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_2.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_3.stl"/>
+      </geometry>
+      <material name="color_ff7a1a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_3.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_4.stl"/>
+      </geometry>
+      <material name="color_202124"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_4.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_5.stl"/>
+      </geometry>
+      <material name="color_d0302b"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_5.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_6.stl"/>
+      </geometry>
+      <material name="color_e8c21a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_6.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_7.stl"/>
+      </geometry>
+      <material name="color_c8ccd2"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_7.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_8.stl"/>
+      </geometry>
+      <material name="color_9ea3a9"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_8.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_9.stl"/>
+      </geometry>
+      <material name="color_3b3d41"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_9.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_10.stl"/>
+      </geometry>
+      <material name="color_ebe9e2"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_10.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_11.stl"/>
+      </geometry>
+      <material name="color_d2a33a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_11.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_12.stl"/>
+      </geometry>
+      <material name="color_a9b0b8"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_12.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_13.stl"/>
+      </geometry>
+      <material name="color_1f4fa8"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_13.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_14.stl"/>
+      </geometry>
+      <material name="color_c62828"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_14.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_15.stl"/>
+      </geometry>
+      <material name="color_232323"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_15.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_16.stl"/>
+      </geometry>
+      <material name="color_f0c419"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_16.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_17.stl"/>
+      </geometry>
+      <material name="color_2a2a2a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_17.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_18.stl"/>
+      </geometry>
+      <material name="color_1d6a3a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_18.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_19.stl"/>
+      </geometry>
+      <material name="color_c3c7cc"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_19.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_20.stl"/>
+      </geometry>
+      <material name="color_26282b"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_20.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_21.stl"/>
+      </geometry>
+      <material name="color_2a62c9"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_21.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_22.stl"/>
+      </geometry>
+      <material name="color_3a3d42"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_22.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_23.stl"/>
+      </geometry>
+      <material name="color_55585d"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_23.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_24.stl"/>
+      </geometry>
+      <material name="color_3cb371"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_24.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_25.stl"/>
+      </geometry>
+      <material name="color_b4b8bd"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_25.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_26.stl"/>
+      </geometry>
+      <material name="color_2d2f33"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_26.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_27.stl"/>
+      </geometry>
+      <material name="color_bcc0c5"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_27.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_28.stl"/>
+      </geometry>
+      <material name="color_5b5e63"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_28.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_29.stl"/>
+      </geometry>
+      <material name="color_1d1e21"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_29.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_30.stl"/>
+      </geometry>
+      <material name="color_1e1f22"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_30.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_31.stl"/>
+      </geometry>
+      <material name="color_45484d"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_31.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_32.stl"/>
+      </geometry>
+      <material name="color_0f1012"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_32.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_33.stl"/>
+      </geometry>
+      <material name="color_1b2436"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/base_link_33.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="fl_hip">
+    <inertial>
+      <origin xyz="0.00332659445662 -0.0127301932803 -0.0551287492353" rpy="0 0 0"/>
+      <mass value="0.0857918124895"/>
+      <inertia ixx="0.0000258703390651" ixy="1.50744055027e-7" ixz="-3.06264493533e-7" iyy="0.0000173569473266" iyz="8.15851946494e-8" izz="0.0000277770149439"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_hip_1.stl"/>
+      </geometry>
+      <material name="color_ff7a1a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_hip_1.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_hip_2.stl"/>
+      </geometry>
+      <material name="color_202124"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_hip_2.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_hip_3.stl"/>
+      </geometry>
+      <material name="color_d0302b"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_hip_3.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_hip_4.stl"/>
+      </geometry>
+      <material name="color_e8c21a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_hip_4.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_hip_5.stl"/>
+      </geometry>
+      <material name="color_c8ccd2"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_hip_5.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_hip_6.stl"/>
+      </geometry>
+      <material name="color_9ea3a9"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_hip_6.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_hip_7.stl"/>
+      </geometry>
+      <material name="color_3b3d41"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_hip_7.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_hip_8.stl"/>
+      </geometry>
+      <material name="color_ebe9e2"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_hip_8.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_hip_9.stl"/>
+      </geometry>
+      <material name="color_d2a33a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_hip_9.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="fr_hip">
+    <inertial>
+      <origin xyz="0.00332659445662 0.0127301932803 -0.0551287492353" rpy="0 0 0"/>
+      <mass value="0.0857918124895"/>
+      <inertia ixx="0.0000258703390651" ixy="-1.50744055028e-7" ixz="-3.06264493533e-7" iyy="0.0000173569473266" iyz="-8.15851946495e-8" izz="0.0000277770149439"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_hip_1.stl"/>
+      </geometry>
+      <material name="color_ff7a1a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_hip_1.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_hip_2.stl"/>
+      </geometry>
+      <material name="color_202124"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_hip_2.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_hip_3.stl"/>
+      </geometry>
+      <material name="color_d0302b"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_hip_3.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_hip_4.stl"/>
+      </geometry>
+      <material name="color_e8c21a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_hip_4.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_hip_5.stl"/>
+      </geometry>
+      <material name="color_c8ccd2"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_hip_5.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_hip_6.stl"/>
+      </geometry>
+      <material name="color_9ea3a9"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_hip_6.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_hip_7.stl"/>
+      </geometry>
+      <material name="color_3b3d41"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_hip_7.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_hip_8.stl"/>
+      </geometry>
+      <material name="color_ebe9e2"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_hip_8.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_hip_9.stl"/>
+      </geometry>
+      <material name="color_d2a33a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_hip_9.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="rl_hip">
+    <inertial>
+      <origin xyz="0.00332659445662 0.0127301932803 -0.0551287492353" rpy="0 0 0"/>
+      <mass value="0.0857918124895"/>
+      <inertia ixx="0.0000258703390651" ixy="-1.50744055028e-7" ixz="-3.06264493533e-7" iyy="0.0000173569473266" iyz="-8.15851946495e-8" izz="0.0000277770149439"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_hip_1.stl"/>
+      </geometry>
+      <material name="color_ff7a1a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_hip_1.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_hip_2.stl"/>
+      </geometry>
+      <material name="color_202124"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_hip_2.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_hip_3.stl"/>
+      </geometry>
+      <material name="color_d0302b"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_hip_3.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_hip_4.stl"/>
+      </geometry>
+      <material name="color_e8c21a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_hip_4.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_hip_5.stl"/>
+      </geometry>
+      <material name="color_c8ccd2"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_hip_5.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_hip_6.stl"/>
+      </geometry>
+      <material name="color_9ea3a9"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_hip_6.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_hip_7.stl"/>
+      </geometry>
+      <material name="color_3b3d41"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_hip_7.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_hip_8.stl"/>
+      </geometry>
+      <material name="color_ebe9e2"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_hip_8.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_hip_9.stl"/>
+      </geometry>
+      <material name="color_d2a33a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_hip_9.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="rr_hip">
+    <inertial>
+      <origin xyz="0.00332659445662 -0.0127301932803 -0.0551287492353" rpy="0 0 0"/>
+      <mass value="0.0857918124895"/>
+      <inertia ixx="0.0000258703390651" ixy="1.50744055027e-7" ixz="-3.06264493533e-7" iyy="0.0000173569473266" iyz="8.15851946494e-8" izz="0.0000277770149439"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_hip_1.stl"/>
+      </geometry>
+      <material name="color_ff7a1a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_hip_1.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_hip_2.stl"/>
+      </geometry>
+      <material name="color_202124"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_hip_2.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_hip_3.stl"/>
+      </geometry>
+      <material name="color_d0302b"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_hip_3.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_hip_4.stl"/>
+      </geometry>
+      <material name="color_e8c21a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_hip_4.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_hip_5.stl"/>
+      </geometry>
+      <material name="color_c8ccd2"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_hip_5.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_hip_6.stl"/>
+      </geometry>
+      <material name="color_9ea3a9"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_hip_6.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_hip_7.stl"/>
+      </geometry>
+      <material name="color_3b3d41"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_hip_7.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_hip_8.stl"/>
+      </geometry>
+      <material name="color_ebe9e2"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_hip_8.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_hip_9.stl"/>
+      </geometry>
+      <material name="color_d2a33a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_hip_9.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="fl_thigh">
+    <inertial>
+      <origin xyz="-0.0456053434577 0.0608071246103 -0.0167015071166" rpy="0 0 0"/>
+      <mass value="0.0915295777435"/>
+      <inertia ixx="0.0000638591110259" ixy="0.0000334325910436" ixz="-0.00000823355848344" iyy="0.0000443567662505" iyz="0.0000109780779779" izz="0.00008383700891"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_thigh_1.stl"/>
+      </geometry>
+      <material name="color_ff7a1a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_thigh_1.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_thigh_2.stl"/>
+      </geometry>
+      <material name="color_202124"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_thigh_2.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_thigh_3.stl"/>
+      </geometry>
+      <material name="color_d0302b"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_thigh_3.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_thigh_4.stl"/>
+      </geometry>
+      <material name="color_e8c21a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_thigh_4.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_thigh_5.stl"/>
+      </geometry>
+      <material name="color_c8ccd2"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_thigh_5.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_thigh_6.stl"/>
+      </geometry>
+      <material name="color_9ea3a9"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_thigh_6.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_thigh_7.stl"/>
+      </geometry>
+      <material name="color_3b3d41"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_thigh_7.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_thigh_8.stl"/>
+      </geometry>
+      <material name="color_ebe9e2"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_thigh_8.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_thigh_9.stl"/>
+      </geometry>
+      <material name="color_d2a33a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_thigh_9.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="fr_thigh">
+    <inertial>
+      <origin xyz="-0.0456053434577 -0.0608071246103 -0.0167015071166" rpy="0 0 0"/>
+      <mass value="0.0915295777435"/>
+      <inertia ixx="0.0000638591110259" ixy="-0.0000334325910436" ixz="-0.00000823355848344" iyy="0.0000443567662505" iyz="-0.0000109780779779" izz="0.00008383700891"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_thigh_1.stl"/>
+      </geometry>
+      <material name="color_ff7a1a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_thigh_1.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_thigh_2.stl"/>
+      </geometry>
+      <material name="color_202124"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_thigh_2.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_thigh_3.stl"/>
+      </geometry>
+      <material name="color_d0302b"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_thigh_3.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_thigh_4.stl"/>
+      </geometry>
+      <material name="color_e8c21a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_thigh_4.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_thigh_5.stl"/>
+      </geometry>
+      <material name="color_c8ccd2"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_thigh_5.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_thigh_6.stl"/>
+      </geometry>
+      <material name="color_9ea3a9"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_thigh_6.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_thigh_7.stl"/>
+      </geometry>
+      <material name="color_3b3d41"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_thigh_7.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_thigh_8.stl"/>
+      </geometry>
+      <material name="color_ebe9e2"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_thigh_8.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_thigh_9.stl"/>
+      </geometry>
+      <material name="color_d2a33a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_thigh_9.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="rl_thigh">
+    <inertial>
+      <origin xyz="-0.0456053434577 -0.0608071246103 -0.0167015071166" rpy="0 0 0"/>
+      <mass value="0.0915295777435"/>
+      <inertia ixx="0.0000638591110259" ixy="-0.0000334325910436" ixz="-0.00000823355848344" iyy="0.0000443567662505" iyz="-0.0000109780779779" izz="0.00008383700891"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_thigh_1.stl"/>
+      </geometry>
+      <material name="color_ff7a1a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_thigh_1.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_thigh_2.stl"/>
+      </geometry>
+      <material name="color_202124"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_thigh_2.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_thigh_3.stl"/>
+      </geometry>
+      <material name="color_d0302b"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_thigh_3.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_thigh_4.stl"/>
+      </geometry>
+      <material name="color_e8c21a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_thigh_4.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_thigh_5.stl"/>
+      </geometry>
+      <material name="color_c8ccd2"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_thigh_5.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_thigh_6.stl"/>
+      </geometry>
+      <material name="color_9ea3a9"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_thigh_6.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_thigh_7.stl"/>
+      </geometry>
+      <material name="color_3b3d41"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_thigh_7.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_thigh_8.stl"/>
+      </geometry>
+      <material name="color_ebe9e2"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_thigh_8.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_thigh_9.stl"/>
+      </geometry>
+      <material name="color_d2a33a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_thigh_9.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="rr_thigh">
+    <inertial>
+      <origin xyz="-0.0456053434577 0.0608071246103 -0.0167015071166" rpy="0 0 0"/>
+      <mass value="0.0915295777435"/>
+      <inertia ixx="0.0000638591110259" ixy="0.0000334325910436" ixz="-0.00000823355848344" iyy="0.0000443567662505" iyz="0.0000109780779779" izz="0.00008383700891"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_thigh_1.stl"/>
+      </geometry>
+      <material name="color_ff7a1a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_thigh_1.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_thigh_2.stl"/>
+      </geometry>
+      <material name="color_202124"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_thigh_2.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_thigh_3.stl"/>
+      </geometry>
+      <material name="color_d0302b"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_thigh_3.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_thigh_4.stl"/>
+      </geometry>
+      <material name="color_e8c21a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_thigh_4.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_thigh_5.stl"/>
+      </geometry>
+      <material name="color_c8ccd2"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_thigh_5.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_thigh_6.stl"/>
+      </geometry>
+      <material name="color_9ea3a9"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_thigh_6.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_thigh_7.stl"/>
+      </geometry>
+      <material name="color_3b3d41"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_thigh_7.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_thigh_8.stl"/>
+      </geometry>
+      <material name="color_ebe9e2"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_thigh_8.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_thigh_9.stl"/>
+      </geometry>
+      <material name="color_d2a33a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_thigh_9.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="fl_shin">
+    <inertial>
+      <origin xyz="0.0342240319376 0.0456320425857 -0.00332407656535" rpy="0 0 0"/>
+      <mass value="0.0230571793046"/>
+      <inertia ixx="0.0000228837265487" ixy="-0.0000162000543801" ixz="-2.43545836741e-7" iyy="0.0000134336948241" iyz="-3.24727782362e-7" izz="0.0000358176890524"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_shin_1.stl"/>
+      </geometry>
+      <material name="color_1d1e20"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_shin_1.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_shin_2.stl"/>
+      </geometry>
+      <material name="color_ff7a1a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fl_shin_2.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="fr_shin">
+    <inertial>
+      <origin xyz="0.0342240319376 -0.0456320425857 -0.00332407657079" rpy="0 0 0"/>
+      <mass value="0.0230571793046"/>
+      <inertia ixx="0.0000228837265486" ixy="0.0000162000543801" ixz="-2.43545833443e-7" iyy="0.000013433694824" iyz="3.24727777917e-7" izz="0.0000358176890524"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_shin_1.stl"/>
+      </geometry>
+      <material name="color_1d1e20"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_shin_1.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_shin_2.stl"/>
+      </geometry>
+      <material name="color_ff7a1a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/fr_shin_2.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="rl_shin">
+    <inertial>
+      <origin xyz="0.0342240319376 -0.0456320425857 -0.00332407657079" rpy="0 0 0"/>
+      <mass value="0.0230571793046"/>
+      <inertia ixx="0.0000228837265486" ixy="0.0000162000543801" ixz="-2.43545833443e-7" iyy="0.000013433694824" iyz="3.24727777917e-7" izz="0.0000358176890524"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_shin_1.stl"/>
+      </geometry>
+      <material name="color_1d1e20"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_shin_1.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_shin_2.stl"/>
+      </geometry>
+      <material name="color_ff7a1a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rl_shin_2.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="rr_shin">
+    <inertial>
+      <origin xyz="0.0342240319376 0.0456320425857 -0.00332407656535" rpy="0 0 0"/>
+      <mass value="0.0230571793046"/>
+      <inertia ixx="0.0000228837265487" ixy="-0.0000162000543801" ixz="-2.43545836741e-7" iyy="0.0000134336948241" iyz="-3.24727782362e-7" izz="0.0000358176890524"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_shin_1.stl"/>
+      </geometry>
+      <material name="color_1d1e20"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_shin_1.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_shin_2.stl"/>
+      </geometry>
+      <material name="color_ff7a1a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/rr_shin_2.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Sensors: each a frame link fixed to the link its part rides in, x forward, y left, z up (REP 103); a camera's optical frame z forward, x right, y down. Gazebo's sensors (gz sim) are on the frame links. -->
+  <link name="imu_link"/>
+  <link name="camera_link"/>
+  <link name="camera_optical_frame"/>
+  <joint name="fl_hip_roll" type="revolute">
+    <parent link="base_link"/>
+    <child link="fl_hip"/>
+    <origin xyz="0.0805 0.038 0.171" rpy="1.57079632679 0 -1.57079632679"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-0.610865238198" upper="0.349065850399" effort="2.9" velocity="4.7"/>
+  </joint>
+  <joint name="fr_hip_roll" type="revolute">
+    <parent link="base_link"/>
+    <child link="fr_hip"/>
+    <origin xyz="0.0805 -0.038 0.171" rpy="-1.57079632679 0 1.57079632679"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-0.349065850399" upper="0.610865238198" effort="2.9" velocity="4.7"/>
+  </joint>
+  <joint name="rl_hip_roll" type="revolute">
+    <parent link="base_link"/>
+    <child link="rl_hip"/>
+    <origin xyz="-0.0805 0.038 0.171" rpy="-1.57079632679 0 -1.57079632679"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-0.349065850399" upper="0.610865238198" effort="2.9" velocity="4.7"/>
+  </joint>
+  <joint name="rr_hip_roll" type="revolute">
+    <parent link="base_link"/>
+    <child link="rr_hip"/>
+    <origin xyz="-0.0805 -0.038 0.171" rpy="1.57079632679 0 1.57079632679"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-0.610865238198" upper="0.349065850399" effort="2.9" velocity="4.7"/>
+  </joint>
+  <joint name="fl_hip_pitch" type="revolute">
+    <parent link="fl_hip"/>
+    <child link="fl_thigh"/>
+    <origin xyz="-0.024 0 -0.0565" rpy="-3.14159265359 1.57079632679 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-1.74532925199" upper="0.436332312999" effort="2.9" velocity="4.7"/>
+  </joint>
+  <joint name="fr_hip_pitch" type="revolute">
+    <parent link="fr_hip"/>
+    <child link="fr_thigh"/>
+    <origin xyz="-0.024 0 -0.0565" rpy="3.14159265359 1.57079632679 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-0.436332312999" upper="1.74532925199" effort="2.9" velocity="4.7"/>
+  </joint>
+  <joint name="rl_hip_pitch" type="revolute">
+    <parent link="rl_hip"/>
+    <child link="rl_thigh"/>
+    <origin xyz="-0.024 0 -0.0565" rpy="3.14159265359 1.57079632679 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-0.436332312999" upper="1.74532925199" effort="2.9" velocity="4.7"/>
+  </joint>
+  <joint name="rr_hip_pitch" type="revolute">
+    <parent link="rr_hip"/>
+    <child link="rr_thigh"/>
+    <origin xyz="-0.024 0 -0.0565" rpy="-3.14159265359 1.57079632679 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-1.74532925199" upper="0.436332312999" effort="2.9" velocity="4.7"/>
+  </joint>
+  <joint name="fl_knee" type="revolute">
+    <parent link="fl_thigh"/>
+    <child link="fl_shin"/>
+    <origin xyz="-0.06 0.08 0.007" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-1.4835298642" upper="1.2217304764" effort="2.9" velocity="4.7"/>
+  </joint>
+  <joint name="fr_knee" type="revolute">
+    <parent link="fr_thigh"/>
+    <child link="fr_shin"/>
+    <origin xyz="-0.06 -0.08 0.007" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-1.2217304764" upper="1.4835298642" effort="2.9" velocity="4.7"/>
+  </joint>
+  <joint name="rl_knee" type="revolute">
+    <parent link="rl_thigh"/>
+    <child link="rl_shin"/>
+    <origin xyz="-0.06 -0.08 0.007" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-1.2217304764" upper="1.4835298642" effort="2.9" velocity="4.7"/>
+  </joint>
+  <joint name="rr_knee" type="revolute">
+    <parent link="rr_thigh"/>
+    <child link="rr_shin"/>
+    <origin xyz="-0.06 0.08 0.007" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-1.4835298642" upper="1.2217304764" effort="2.9" velocity="4.7"/>
+  </joint>
+  <joint name="imu_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="imu_link"/>
+    <origin xyz="0 0 0.16375" rpy="0 0 0"/>
+  </joint>
+  <joint name="camera_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="camera_link"/>
+    <origin xyz="0.1108 0.0175 0.1989" rpy="0 0 0"/>
+  </joint>
+  <joint name="camera_optical_joint" type="fixed">
+    <parent link="camera_link"/>
+    <child link="camera_optical_frame"/>
+    <origin xyz="0 0 0" rpy="-1.57079632679 0 -1.57079632679"/>
+  </joint>
+  <gazebo reference="imu_link">
+    <sensor name="imu" type="imu">
+      <always_on>true</always_on>
+      <update_rate>400</update_rate>
+      <visualize>false</visualize>
+      <topic>imu/data</topic>
+      <gz_frame_id>imu_link</gz_frame_id>
+      <imu>
+        <angular_velocity>
+          <x>
+            <noise type="gaussian">
+              <mean>0</mean>
+              <stddev>0.0002</stddev>
+            </noise>
+          </x>
+          <y>
+            <noise type="gaussian">
+              <mean>0</mean>
+              <stddev>0.0002</stddev>
+            </noise>
+          </y>
+          <z>
+            <noise type="gaussian">
+              <mean>0</mean>
+              <stddev>0.0002</stddev>
+            </noise>
+          </z>
+        </angular_velocity>
+        <linear_acceleration>
+          <x>
+            <noise type="gaussian">
+              <mean>0</mean>
+              <stddev>0.017</stddev>
+            </noise>
+          </x>
+          <y>
+            <noise type="gaussian">
+              <mean>0</mean>
+              <stddev>0.017</stddev>
+            </noise>
+          </y>
+          <z>
+            <noise type="gaussian">
+              <mean>0</mean>
+              <stddev>0.017</stddev>
+            </noise>
+          </z>
+        </linear_acceleration>
+      </imu>
+    </sensor>
+  </gazebo>
+  <gazebo reference="camera_link">
+    <sensor name="camera" type="rgbd_camera">
+      <always_on>true</always_on>
+      <update_rate>30</update_rate>
+      <visualize>true</visualize>
+      <topic>camera</topic>
+      <gz_frame_id>camera_link</gz_frame_id>
+      <camera>
+        <horizontal_fov>1.51843644924</horizontal_fov>
+        <image>
+          <width>640</width>
+          <height>374</height>
+          <format>R8G8B8</format>
+        </image>
+        <clip>
+          <near>0.05</near>
+          <far>50</far>
+        </clip>
+        <depth_camera>
+          <clip>
+            <near>0.3</near>
+            <far>3</far>
+          </clip>
+        </depth_camera>
+        <noise>
+          <type>gaussian</type>
+          <mean>0</mean>
+          <stddev>0.007</stddev>
+        </noise>
+      </camera>
+    </sensor>
+  </gazebo>
+</robot>
