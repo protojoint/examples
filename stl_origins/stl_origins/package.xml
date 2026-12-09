@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>stl_origins</name>
+  <version>0.1.0</version>
+  <description>One arm, its STL meshes with three different origins and one in the wrong unit, side by side in RViz.</description>
+  <maintainer email="support@protojoint.ai">ProtoJoint AI</maintainer>
+  <license>MIT</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>robot_state_publisher</exec_depend>
+  <exec_depend>joint_state_publisher_gui</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>

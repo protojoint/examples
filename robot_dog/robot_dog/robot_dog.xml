@@ -1,0 +1,342 @@
+<!-- robot_dog, exported from ProtoJoint. Units: meters, radians, kilograms, kg*m^2. A body's frame is its joint's frame; the meshes are in it. The links collide with the world but not with one another (contype 1, conaffinity 0). -->
+<mujoco model="robot_dog">
+  <compiler angle="radian" meshdir="meshes" autolimits="true"/>
+  <asset>
+    <material name="color_2f3237" rgba="0.18431372549 0.196078431373 0.21568627451 1"/>
+    <material name="color_c9ced4" rgba="0.788235294118 0.807843137255 0.83137254902 1"/>
+    <material name="color_ff7a1a" rgba="1 0.478431372549 0.101960784314 1"/>
+    <material name="color_202124" rgba="0.125490196078 0.129411764706 0.141176470588 1"/>
+    <material name="color_d0302b" rgba="0.81568627451 0.188235294118 0.16862745098 1"/>
+    <material name="color_e8c21a" rgba="0.909803921569 0.760784313725 0.101960784314 1"/>
+    <material name="color_c8ccd2" rgba="0.78431372549 0.8 0.823529411765 1"/>
+    <material name="color_9ea3a9" rgba="0.619607843137 0.639215686275 0.662745098039 1"/>
+    <material name="color_3b3d41" rgba="0.23137254902 0.239215686275 0.254901960784 1"/>
+    <material name="color_ebe9e2" rgba="0.921568627451 0.913725490196 0.886274509804 1"/>
+    <material name="color_d2a33a" rgba="0.823529411765 0.639215686275 0.227450980392 1"/>
+    <material name="color_a9b0b8" rgba="0.662745098039 0.690196078431 0.721568627451 1"/>
+    <material name="color_1f4fa8" rgba="0.121568627451 0.309803921569 0.658823529412 1"/>
+    <material name="color_c62828" rgba="0.776470588235 0.156862745098 0.156862745098 1"/>
+    <material name="color_232323" rgba="0.137254901961 0.137254901961 0.137254901961 1"/>
+    <material name="color_f0c419" rgba="0.941176470588 0.76862745098 0.0980392156863 1"/>
+    <material name="color_2a2a2a" rgba="0.164705882353 0.164705882353 0.164705882353 1"/>
+    <material name="color_1d6a3a" rgba="0.113725490196 0.41568627451 0.227450980392 1"/>
+    <material name="color_c3c7cc" rgba="0.764705882353 0.780392156863 0.8 1"/>
+    <material name="color_26282b" rgba="0.149019607843 0.156862745098 0.16862745098 1"/>
+    <material name="color_2a62c9" rgba="0.164705882353 0.38431372549 0.788235294118 1"/>
+    <material name="color_3a3d42" rgba="0.227450980392 0.239215686275 0.258823529412 1"/>
+    <material name="color_55585d" rgba="0.333333333333 0.345098039216 0.364705882353 1"/>
+    <material name="color_3cb371" rgba="0.235294117647 0.701960784314 0.443137254902 1"/>
+    <material name="color_b4b8bd" rgba="0.705882352941 0.721568627451 0.741176470588 1"/>
+    <material name="color_2d2f33" rgba="0.176470588235 0.18431372549 0.2 1"/>
+    <material name="color_bcc0c5" rgba="0.737254901961 0.752941176471 0.772549019608 1"/>
+    <material name="color_5b5e63" rgba="0.356862745098 0.36862745098 0.388235294118 1"/>
+    <material name="color_1d1e21" rgba="0.113725490196 0.117647058824 0.129411764706 1"/>
+    <material name="color_1e1f22" rgba="0.117647058824 0.121568627451 0.133333333333 1"/>
+    <material name="color_45484d" rgba="0.270588235294 0.282352941176 0.301960784314 1"/>
+    <material name="color_0f1012" rgba="0.0588235294118 0.0627450980392 0.0705882352941 1"/>
+    <material name="color_1b2436" rgba="0.105882352941 0.141176470588 0.211764705882 1"/>
+    <material name="color_1d1e20" rgba="0.113725490196 0.117647058824 0.125490196078 1"/>
+    <mesh name="base_link_1" file="base_link_1.stl"/>
+    <mesh name="base_link_2" file="base_link_2.stl"/>
+    <mesh name="base_link_3" file="base_link_3.stl"/>
+    <mesh name="base_link_4" file="base_link_4.stl"/>
+    <mesh name="base_link_5" file="base_link_5.stl"/>
+    <mesh name="base_link_6" file="base_link_6.stl"/>
+    <mesh name="base_link_7" file="base_link_7.stl"/>
+    <mesh name="base_link_8" file="base_link_8.stl"/>
+    <mesh name="base_link_9" file="base_link_9.stl"/>
+    <mesh name="base_link_10" file="base_link_10.stl"/>
+    <mesh name="base_link_11" file="base_link_11.stl"/>
+    <mesh name="base_link_12" file="base_link_12.stl"/>
+    <mesh name="base_link_13" file="base_link_13.stl"/>
+    <mesh name="base_link_14" file="base_link_14.stl"/>
+    <mesh name="base_link_15" file="base_link_15.stl"/>
+    <mesh name="base_link_16" file="base_link_16.stl"/>
+    <mesh name="base_link_17" file="base_link_17.stl"/>
+    <mesh name="base_link_18" file="base_link_18.stl"/>
+    <mesh name="base_link_19" file="base_link_19.stl"/>
+    <mesh name="base_link_20" file="base_link_20.stl"/>
+    <mesh name="base_link_21" file="base_link_21.stl"/>
+    <mesh name="base_link_22" file="base_link_22.stl"/>
+    <mesh name="base_link_23" file="base_link_23.stl"/>
+    <mesh name="base_link_24" file="base_link_24.stl"/>
+    <mesh name="base_link_25" file="base_link_25.stl"/>
+    <mesh name="base_link_26" file="base_link_26.stl"/>
+    <mesh name="base_link_27" file="base_link_27.stl"/>
+    <mesh name="base_link_28" file="base_link_28.stl"/>
+    <mesh name="base_link_29" file="base_link_29.stl"/>
+    <mesh name="base_link_30" file="base_link_30.stl"/>
+    <mesh name="base_link_31" file="base_link_31.stl"/>
+    <mesh name="base_link_32" file="base_link_32.stl"/>
+    <mesh name="base_link_33" file="base_link_33.stl"/>
+    <mesh name="fl_hip_1" file="fl_hip_1.stl"/>
+    <mesh name="fl_hip_2" file="fl_hip_2.stl"/>
+    <mesh name="fl_hip_3" file="fl_hip_3.stl"/>
+    <mesh name="fl_hip_4" file="fl_hip_4.stl"/>
+    <mesh name="fl_hip_5" file="fl_hip_5.stl"/>
+    <mesh name="fl_hip_6" file="fl_hip_6.stl"/>
+    <mesh name="fl_hip_7" file="fl_hip_7.stl"/>
+    <mesh name="fl_hip_8" file="fl_hip_8.stl"/>
+    <mesh name="fl_hip_9" file="fl_hip_9.stl"/>
+    <mesh name="fl_thigh_1" file="fl_thigh_1.stl"/>
+    <mesh name="fl_thigh_2" file="fl_thigh_2.stl"/>
+    <mesh name="fl_thigh_3" file="fl_thigh_3.stl"/>
+    <mesh name="fl_thigh_4" file="fl_thigh_4.stl"/>
+    <mesh name="fl_thigh_5" file="fl_thigh_5.stl"/>
+    <mesh name="fl_thigh_6" file="fl_thigh_6.stl"/>
+    <mesh name="fl_thigh_7" file="fl_thigh_7.stl"/>
+    <mesh name="fl_thigh_8" file="fl_thigh_8.stl"/>
+    <mesh name="fl_thigh_9" file="fl_thigh_9.stl"/>
+    <mesh name="fl_shin_1" file="fl_shin_1.stl"/>
+    <mesh name="fl_shin_2" file="fl_shin_2.stl"/>
+    <mesh name="fr_hip_1" file="fr_hip_1.stl"/>
+    <mesh name="fr_hip_2" file="fr_hip_2.stl"/>
+    <mesh name="fr_hip_3" file="fr_hip_3.stl"/>
+    <mesh name="fr_hip_4" file="fr_hip_4.stl"/>
+    <mesh name="fr_hip_5" file="fr_hip_5.stl"/>
+    <mesh name="fr_hip_6" file="fr_hip_6.stl"/>
+    <mesh name="fr_hip_7" file="fr_hip_7.stl"/>
+    <mesh name="fr_hip_8" file="fr_hip_8.stl"/>
+    <mesh name="fr_hip_9" file="fr_hip_9.stl"/>
+    <mesh name="fr_thigh_1" file="fr_thigh_1.stl"/>
+    <mesh name="fr_thigh_2" file="fr_thigh_2.stl"/>
+    <mesh name="fr_thigh_3" file="fr_thigh_3.stl"/>
+    <mesh name="fr_thigh_4" file="fr_thigh_4.stl"/>
+    <mesh name="fr_thigh_5" file="fr_thigh_5.stl"/>
+    <mesh name="fr_thigh_6" file="fr_thigh_6.stl"/>
+    <mesh name="fr_thigh_7" file="fr_thigh_7.stl"/>
+    <mesh name="fr_thigh_8" file="fr_thigh_8.stl"/>
+    <mesh name="fr_thigh_9" file="fr_thigh_9.stl"/>
+    <mesh name="fr_shin_1" file="fr_shin_1.stl"/>
+    <mesh name="fr_shin_2" file="fr_shin_2.stl"/>
+    <mesh name="rr_hip_1" file="rr_hip_1.stl"/>
+    <mesh name="rr_hip_2" file="rr_hip_2.stl"/>
+    <mesh name="rr_hip_3" file="rr_hip_3.stl"/>
+    <mesh name="rr_hip_4" file="rr_hip_4.stl"/>
+    <mesh name="rr_hip_5" file="rr_hip_5.stl"/>
+    <mesh name="rr_hip_6" file="rr_hip_6.stl"/>
+    <mesh name="rr_hip_7" file="rr_hip_7.stl"/>
+    <mesh name="rr_hip_8" file="rr_hip_8.stl"/>
+    <mesh name="rr_hip_9" file="rr_hip_9.stl"/>
+    <mesh name="rr_thigh_1" file="rr_thigh_1.stl"/>
+    <mesh name="rr_thigh_2" file="rr_thigh_2.stl"/>
+    <mesh name="rr_thigh_3" file="rr_thigh_3.stl"/>
+    <mesh name="rr_thigh_4" file="rr_thigh_4.stl"/>
+    <mesh name="rr_thigh_5" file="rr_thigh_5.stl"/>
+    <mesh name="rr_thigh_6" file="rr_thigh_6.stl"/>
+    <mesh name="rr_thigh_7" file="rr_thigh_7.stl"/>
+    <mesh name="rr_thigh_8" file="rr_thigh_8.stl"/>
+    <mesh name="rr_thigh_9" file="rr_thigh_9.stl"/>
+    <mesh name="rr_shin_1" file="rr_shin_1.stl"/>
+    <mesh name="rr_shin_2" file="rr_shin_2.stl"/>
+    <mesh name="rl_hip_1" file="rl_hip_1.stl"/>
+    <mesh name="rl_hip_2" file="rl_hip_2.stl"/>
+    <mesh name="rl_hip_3" file="rl_hip_3.stl"/>
+    <mesh name="rl_hip_4" file="rl_hip_4.stl"/>
+    <mesh name="rl_hip_5" file="rl_hip_5.stl"/>
+    <mesh name="rl_hip_6" file="rl_hip_6.stl"/>
+    <mesh name="rl_hip_7" file="rl_hip_7.stl"/>
+    <mesh name="rl_hip_8" file="rl_hip_8.stl"/>
+    <mesh name="rl_hip_9" file="rl_hip_9.stl"/>
+    <mesh name="rl_thigh_1" file="rl_thigh_1.stl"/>
+    <mesh name="rl_thigh_2" file="rl_thigh_2.stl"/>
+    <mesh name="rl_thigh_3" file="rl_thigh_3.stl"/>
+    <mesh name="rl_thigh_4" file="rl_thigh_4.stl"/>
+    <mesh name="rl_thigh_5" file="rl_thigh_5.stl"/>
+    <mesh name="rl_thigh_6" file="rl_thigh_6.stl"/>
+    <mesh name="rl_thigh_7" file="rl_thigh_7.stl"/>
+    <mesh name="rl_thigh_8" file="rl_thigh_8.stl"/>
+    <mesh name="rl_thigh_9" file="rl_thigh_9.stl"/>
+    <mesh name="rl_shin_1" file="rl_shin_1.stl"/>
+    <mesh name="rl_shin_2" file="rl_shin_2.stl"/>
+  </asset>
+  <worldbody>
+    <body name="base_link" pos="0 0 0" quat="1 0 0 0">
+      <freejoint name="base_link_free"/>
+      <inertial pos="0.00980691045127 0.0000036576392751 0.168542583023" mass="0.742675895784" fullinertia="0.00073268859068 0.00450669360238 0.00466484193695 -9.92417743333e-7 -0.000153586953754 -9.98876145129e-7"/>
+      <geom type="mesh" mesh="base_link_1" material="color_2f3237" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_2" material="color_c9ced4" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_3" material="color_ff7a1a" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_4" material="color_202124" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_5" material="color_d0302b" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_6" material="color_e8c21a" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_7" material="color_c8ccd2" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_8" material="color_9ea3a9" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_9" material="color_3b3d41" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_10" material="color_ebe9e2" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_11" material="color_d2a33a" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_12" material="color_a9b0b8" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_13" material="color_1f4fa8" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_14" material="color_c62828" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_15" material="color_232323" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_16" material="color_f0c419" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_17" material="color_2a2a2a" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_18" material="color_1d6a3a" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_19" material="color_c3c7cc" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_20" material="color_26282b" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_21" material="color_2a62c9" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_22" material="color_3a3d42" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_23" material="color_55585d" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_24" material="color_3cb371" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_25" material="color_b4b8bd" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_26" material="color_2d2f33" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_27" material="color_bcc0c5" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_28" material="color_5b5e63" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_29" material="color_1d1e21" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_30" material="color_1e1f22" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_31" material="color_45484d" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_32" material="color_0f1012" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_33" material="color_1b2436" contype="1" conaffinity="0"/>
+      <site name="imu" pos="0 0 0.16375" quat="1 0 0 0" size="0.005" group="4"/>
+      <site name="camera" pos="0.1108 0.0175 0.1989" quat="1 0 0 0" size="0.005" group="4"/>
+      <camera name="camera" mode="fixed" pos="0.1108 0.0175 0.1989" xyaxes="0 -1 0 0 0 1" fovy="58.0212213123" resolution="640 374"/>
+      <body name="fl_hip" pos="0.0805 0.038 0.171" quat="0.5 0.5 -0.5 -0.5">
+        <joint name="fl_hip_roll" type="hinge" axis="0 0 1" range="-0.610865238198 0.349065850399" damping="0.256278298505"/>
+        <inertial pos="0.00332659445662 -0.0127301932803 -0.0551287492353" mass="0.0857918124895" fullinertia="0.0000258703390651 0.0000173569473266 0.0000277770149439 1.50744055027e-7 -3.06264493533e-7 8.15851946494e-8"/>
+        <geom type="mesh" mesh="fl_hip_1" material="color_ff7a1a" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="fl_hip_2" material="color_202124" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="fl_hip_3" material="color_d0302b" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="fl_hip_4" material="color_e8c21a" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="fl_hip_5" material="color_c8ccd2" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="fl_hip_6" material="color_9ea3a9" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="fl_hip_7" material="color_3b3d41" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="fl_hip_8" material="color_ebe9e2" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="fl_hip_9" material="color_d2a33a" contype="1" conaffinity="0"/>
+        <body name="fl_thigh" pos="-0.024 0 -0.0565" quat="0 -0.707106781187 0 0.707106781187">
+          <joint name="fl_hip_pitch" type="hinge" axis="0 0 1" range="-1.74532925199 0.436332312999" damping="0.308308070121"/>
+          <inertial pos="-0.0456053434577 0.0608071246103 -0.0167015071166" mass="0.0915295777435" fullinertia="0.0000638591110259 0.0000443567662505 0.00008383700891 0.0000334325910436 -0.00000823355848344 0.0000109780779779"/>
+          <geom type="mesh" mesh="fl_thigh_1" material="color_ff7a1a" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="fl_thigh_2" material="color_202124" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="fl_thigh_3" material="color_d0302b" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="fl_thigh_4" material="color_e8c21a" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="fl_thigh_5" material="color_c8ccd2" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="fl_thigh_6" material="color_9ea3a9" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="fl_thigh_7" material="color_3b3d41" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="fl_thigh_8" material="color_ebe9e2" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="fl_thigh_9" material="color_d2a33a" contype="1" conaffinity="0"/>
+          <body name="fl_shin" pos="-0.06 0.08 0.007" quat="1 0 0 0">
+            <joint name="fl_knee" type="hinge" axis="0 0 1" range="-1.4835298642 1.2217304764" damping="0.0332507346778"/>
+            <inertial pos="0.0342240319376 0.0456320425857 -0.00332407656535" mass="0.0230571793046" fullinertia="0.0000228837265487 0.0000134336948241 0.0000358176890524 -0.0000162000543801 -2.43545836741e-7 -3.24727782362e-7"/>
+            <geom type="mesh" mesh="fl_shin_1" material="color_1d1e20" contype="1" conaffinity="0"/>
+            <geom type="mesh" mesh="fl_shin_2" material="color_ff7a1a" contype="1" conaffinity="0"/>
+          </body>
+        </body>
+      </body>
+      <body name="fr_hip" pos="0.0805 -0.038 0.171" quat="0.5 -0.5 -0.5 0.5">
+        <joint name="fr_hip_roll" type="hinge" axis="0 0 1" range="-0.349065850399 0.610865238198" damping="0.256278298502"/>
+        <inertial pos="0.00332659445662 0.0127301932803 -0.0551287492353" mass="0.0857918124895" fullinertia="0.0000258703390651 0.0000173569473266 0.0000277770149439 -1.50744055028e-7 -3.06264493533e-7 -8.15851946495e-8"/>
+        <geom type="mesh" mesh="fr_hip_1" material="color_ff7a1a" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="fr_hip_2" material="color_202124" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="fr_hip_3" material="color_d0302b" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="fr_hip_4" material="color_e8c21a" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="fr_hip_5" material="color_c8ccd2" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="fr_hip_6" material="color_9ea3a9" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="fr_hip_7" material="color_3b3d41" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="fr_hip_8" material="color_ebe9e2" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="fr_hip_9" material="color_d2a33a" contype="1" conaffinity="0"/>
+        <body name="fr_thigh" pos="-0.024 0 -0.0565" quat="0 0.707106781187 0 -0.707106781187">
+          <joint name="fr_hip_pitch" type="hinge" axis="0 0 1" range="-0.436332312999 1.74532925199" damping="0.308308070121"/>
+          <inertial pos="-0.0456053434577 -0.0608071246103 -0.0167015071166" mass="0.0915295777435" fullinertia="0.0000638591110259 0.0000443567662505 0.00008383700891 -0.0000334325910436 -0.00000823355848344 -0.0000109780779779"/>
+          <geom type="mesh" mesh="fr_thigh_1" material="color_ff7a1a" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="fr_thigh_2" material="color_202124" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="fr_thigh_3" material="color_d0302b" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="fr_thigh_4" material="color_e8c21a" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="fr_thigh_5" material="color_c8ccd2" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="fr_thigh_6" material="color_9ea3a9" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="fr_thigh_7" material="color_3b3d41" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="fr_thigh_8" material="color_ebe9e2" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="fr_thigh_9" material="color_d2a33a" contype="1" conaffinity="0"/>
+          <body name="fr_shin" pos="-0.06 -0.08 0.007" quat="1 0 0 0">
+            <joint name="fr_knee" type="hinge" axis="0 0 1" range="-1.2217304764 1.4835298642" damping="0.0332507346778"/>
+            <inertial pos="0.0342240319376 -0.0456320425857 -0.00332407657079" mass="0.0230571793046" fullinertia="0.0000228837265486 0.000013433694824 0.0000358176890524 0.0000162000543801 -2.43545833443e-7 3.24727777917e-7"/>
+            <geom type="mesh" mesh="fr_shin_1" material="color_1d1e20" contype="1" conaffinity="0"/>
+            <geom type="mesh" mesh="fr_shin_2" material="color_ff7a1a" contype="1" conaffinity="0"/>
+          </body>
+        </body>
+      </body>
+      <body name="rl_hip" pos="-0.0805 0.038 0.171" quat="0.5 -0.5 0.5 -0.5">
+        <joint name="rl_hip_roll" type="hinge" axis="0 0 1" range="-0.349065850399 0.610865238198" damping="0.256278298502"/>
+        <inertial pos="0.00332659445662 0.0127301932803 -0.0551287492353" mass="0.0857918124895" fullinertia="0.0000258703390651 0.0000173569473266 0.0000277770149439 -1.50744055028e-7 -3.06264493533e-7 -8.15851946495e-8"/>
+        <geom type="mesh" mesh="rl_hip_1" material="color_ff7a1a" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="rl_hip_2" material="color_202124" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="rl_hip_3" material="color_d0302b" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="rl_hip_4" material="color_e8c21a" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="rl_hip_5" material="color_c8ccd2" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="rl_hip_6" material="color_9ea3a9" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="rl_hip_7" material="color_3b3d41" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="rl_hip_8" material="color_ebe9e2" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="rl_hip_9" material="color_d2a33a" contype="1" conaffinity="0"/>
+        <body name="rl_thigh" pos="-0.024 0 -0.0565" quat="0 0.707106781187 0 -0.707106781187">
+          <joint name="rl_hip_pitch" type="hinge" axis="0 0 1" range="-0.436332312999 1.74532925199" damping="0.308308070121"/>
+          <inertial pos="-0.0456053434577 -0.0608071246103 -0.0167015071166" mass="0.0915295777435" fullinertia="0.0000638591110259 0.0000443567662505 0.00008383700891 -0.0000334325910436 -0.00000823355848344 -0.0000109780779779"/>
+          <geom type="mesh" mesh="rl_thigh_1" material="color_ff7a1a" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="rl_thigh_2" material="color_202124" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="rl_thigh_3" material="color_d0302b" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="rl_thigh_4" material="color_e8c21a" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="rl_thigh_5" material="color_c8ccd2" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="rl_thigh_6" material="color_9ea3a9" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="rl_thigh_7" material="color_3b3d41" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="rl_thigh_8" material="color_ebe9e2" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="rl_thigh_9" material="color_d2a33a" contype="1" conaffinity="0"/>
+          <body name="rl_shin" pos="-0.06 -0.08 0.007" quat="1 0 0 0">
+            <joint name="rl_knee" type="hinge" axis="0 0 1" range="-1.2217304764 1.4835298642" damping="0.0332507346778"/>
+            <inertial pos="0.0342240319376 -0.0456320425857 -0.00332407657079" mass="0.0230571793046" fullinertia="0.0000228837265486 0.000013433694824 0.0000358176890524 0.0000162000543801 -2.43545833443e-7 3.24727777917e-7"/>
+            <geom type="mesh" mesh="rl_shin_1" material="color_1d1e20" contype="1" conaffinity="0"/>
+            <geom type="mesh" mesh="rl_shin_2" material="color_ff7a1a" contype="1" conaffinity="0"/>
+          </body>
+        </body>
+      </body>
+      <body name="rr_hip" pos="-0.0805 -0.038 0.171" quat="0.5 0.5 0.5 0.5">
+        <joint name="rr_hip_roll" type="hinge" axis="0 0 1" range="-0.610865238198 0.349065850399" damping="0.256278298505"/>
+        <inertial pos="0.00332659445662 -0.0127301932803 -0.0551287492353" mass="0.0857918124895" fullinertia="0.0000258703390651 0.0000173569473266 0.0000277770149439 1.50744055027e-7 -3.06264493533e-7 8.15851946494e-8"/>
+        <geom type="mesh" mesh="rr_hip_1" material="color_ff7a1a" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="rr_hip_2" material="color_202124" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="rr_hip_3" material="color_d0302b" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="rr_hip_4" material="color_e8c21a" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="rr_hip_5" material="color_c8ccd2" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="rr_hip_6" material="color_9ea3a9" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="rr_hip_7" material="color_3b3d41" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="rr_hip_8" material="color_ebe9e2" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="rr_hip_9" material="color_d2a33a" contype="1" conaffinity="0"/>
+        <body name="rr_thigh" pos="-0.024 0 -0.0565" quat="0 -0.707106781187 0 0.707106781187">
+          <joint name="rr_hip_pitch" type="hinge" axis="0 0 1" range="-1.74532925199 0.436332312999" damping="0.308308070121"/>
+          <inertial pos="-0.0456053434577 0.0608071246103 -0.0167015071166" mass="0.0915295777435" fullinertia="0.0000638591110259 0.0000443567662505 0.00008383700891 0.0000334325910436 -0.00000823355848344 0.0000109780779779"/>
+          <geom type="mesh" mesh="rr_thigh_1" material="color_ff7a1a" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="rr_thigh_2" material="color_202124" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="rr_thigh_3" material="color_d0302b" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="rr_thigh_4" material="color_e8c21a" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="rr_thigh_5" material="color_c8ccd2" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="rr_thigh_6" material="color_9ea3a9" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="rr_thigh_7" material="color_3b3d41" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="rr_thigh_8" material="color_ebe9e2" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="rr_thigh_9" material="color_d2a33a" contype="1" conaffinity="0"/>
+          <body name="rr_shin" pos="-0.06 0.08 0.007" quat="1 0 0 0">
+            <joint name="rr_knee" type="hinge" axis="0 0 1" range="-1.4835298642 1.2217304764" damping="0.0332507346778"/>
+            <inertial pos="0.0342240319376 0.0456320425857 -0.00332407656535" mass="0.0230571793046" fullinertia="0.0000228837265487 0.0000134336948241 0.0000358176890524 -0.0000162000543801 -2.43545836741e-7 -3.24727782362e-7"/>
+            <geom type="mesh" mesh="rr_shin_1" material="color_1d1e20" contype="1" conaffinity="0"/>
+            <geom type="mesh" mesh="rr_shin_2" material="color_ff7a1a" contype="1" conaffinity="0"/>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <position name="fl_hip_roll" joint="fl_hip_roll" kp="19.2208723878" ctrlrange="-0.610865238198 0.349065850399" forcerange="-2.9 2.9"/>
+    <position name="fl_hip_pitch" joint="fl_hip_pitch" kp="23.1231052591" ctrlrange="-1.74532925199 0.436332312999" forcerange="-2.9 2.9"/>
+    <position name="fl_knee" joint="fl_knee" kp="2.49380510084" ctrlrange="-1.4835298642 1.2217304764" forcerange="-2.9 2.9"/>
+    <position name="fr_hip_roll" joint="fr_hip_roll" kp="19.2208723877" ctrlrange="-0.349065850399 0.610865238198" forcerange="-2.9 2.9"/>
+    <position name="fr_hip_pitch" joint="fr_hip_pitch" kp="23.1231052591" ctrlrange="-0.436332312999 1.74532925199" forcerange="-2.9 2.9"/>
+    <position name="fr_knee" joint="fr_knee" kp="2.49380510084" ctrlrange="-1.2217304764 1.4835298642" forcerange="-2.9 2.9"/>
+    <position name="rl_hip_roll" joint="rl_hip_roll" kp="19.2208723877" ctrlrange="-0.349065850399 0.610865238198" forcerange="-2.9 2.9"/>
+    <position name="rl_hip_pitch" joint="rl_hip_pitch" kp="23.1231052591" ctrlrange="-0.436332312999 1.74532925199" forcerange="-2.9 2.9"/>
+    <position name="rl_knee" joint="rl_knee" kp="2.49380510084" ctrlrange="-1.2217304764 1.4835298642" forcerange="-2.9 2.9"/>
+    <position name="rr_hip_roll" joint="rr_hip_roll" kp="19.2208723878" ctrlrange="-0.610865238198 0.349065850399" forcerange="-2.9 2.9"/>
+    <position name="rr_hip_pitch" joint="rr_hip_pitch" kp="23.1231052591" ctrlrange="-1.74532925199 0.436332312999" forcerange="-2.9 2.9"/>
+    <position name="rr_knee" joint="rr_knee" kp="2.49380510084" ctrlrange="-1.4835298642 1.2217304764" forcerange="-2.9 2.9"/>
+  </actuator>
+  <sensor>
+    <accelerometer name="imu_accel" site="imu" noise="0.017"/>
+    <gyro name="imu_gyro" site="imu" noise="0.0002"/>
+    <framequat name="imu_quat" objtype="site" objname="imu"/>
+  </sensor>
+</mujoco>

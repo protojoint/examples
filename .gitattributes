@@ -1,0 +1,6 @@
+# one line ending for every text file, whatever the machine: a shell script with CRLF does not run in bash
+* text=auto eol=lf
+*.stl binary
+*.dae binary
+*.png binary
+*.obj text eol=lf

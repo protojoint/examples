@@ -1,0 +1,7 @@
+__pycache__/
+# what MuJoCo writes beside a model it warns or fails on
+MUJOCO_LOG.TXT
+# what colcon makes
+build/
+install/
+log/

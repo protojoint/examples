@@ -1,0 +1,144 @@
+<!-- gantry, exported from ProtoJoint. Units: meters, radians, kilograms, kg*m^2. A body's frame is its joint's frame; the meshes are in it. The links collide with the world but not with one another (contype 1, conaffinity 0). -->
+<mujoco model="gantry">
+  <compiler angle="radian" meshdir="meshes" autolimits="true"/>
+  <asset>
+    <material name="color_dfe5ea" rgba="0.874509803922 0.898039215686 0.917647058824 1"/>
+    <material name="color_d6b88e" rgba="0.839215686275 0.721568627451 0.556862745098 1"/>
+    <material name="color_e5483c" rgba="0.898039215686 0.282352941176 0.235294117647 1"/>
+    <material name="color_3fb950" rgba="0.247058823529 0.725490196078 0.313725490196 1"/>
+    <material name="color_3d8bfd" rgba="0.239215686275 0.545098039216 0.992156862745 1"/>
+    <material name="color_f2c230" rgba="0.949019607843 0.760784313725 0.188235294118 1"/>
+    <material name="color_c3c8ce" rgba="0.764705882353 0.78431372549 0.807843137255 1"/>
+    <material name="color_f08a24" rgba="0.941176470588 0.541176470588 0.141176470588 1"/>
+    <material name="color_232427" rgba="0.137254901961 0.141176470588 0.152941176471 1"/>
+    <material name="color_b7bcc2" rgba="0.717647058824 0.737254901961 0.760784313725 1"/>
+    <material name="color_ebe9e2" rgba="0.921568627451 0.913725490196 0.886274509804 1"/>
+    <material name="color_d2a33a" rgba="0.823529411765 0.639215686275 0.227450980392 1"/>
+    <material name="color_b8bdc3" rgba="0.721568627451 0.741176470588 0.764705882353 1"/>
+    <material name="color_c8ccd2" rgba="0.78431372549 0.8 0.823529411765 1"/>
+    <material name="color_2a2b2e" rgba="0.164705882353 0.16862745098 0.180392156863 1"/>
+    <material name="color_1d1e20" rgba="0.113725490196 0.117647058824 0.125490196078 1"/>
+    <material name="color_b4b9bf" rgba="0.705882352941 0.725490196078 0.749019607843 1"/>
+    <material name="color_1f2023" rgba="0.121568627451 0.125490196078 0.137254901961 1"/>
+    <material name="color_a8322a" rgba="0.658823529412 0.196078431373 0.164705882353 1"/>
+    <material name="color_c9ced5" rgba="0.788235294118 0.807843137255 0.835294117647 1"/>
+    <material name="color_2b5fa8" rgba="0.16862745098 0.372549019608 0.658823529412 1"/>
+    <material name="color_1d6a3a" rgba="0.113725490196 0.41568627451 0.227450980392 1"/>
+    <material name="color_c3c7cc" rgba="0.764705882353 0.780392156863 0.8 1"/>
+    <material name="color_1c1d20" rgba="0.109803921569 0.113725490196 0.125490196078 1"/>
+    <material name="color_24324a" rgba="0.141176470588 0.196078431373 0.290196078431 1"/>
+    <material name="color_c98a2b" rgba="0.788235294118 0.541176470588 0.16862745098 1"/>
+    <mesh name="base_link_1" file="base_link_1.stl"/>
+    <mesh name="base_link_2" file="base_link_2.stl"/>
+    <mesh name="base_link_3" file="base_link_3.stl"/>
+    <mesh name="base_link_4" file="base_link_4.stl"/>
+    <mesh name="base_link_5" file="base_link_5.stl"/>
+    <mesh name="base_link_6" file="base_link_6.stl"/>
+    <mesh name="base_link_7" file="base_link_7.stl"/>
+    <mesh name="base_link_8" file="base_link_8.stl"/>
+    <mesh name="base_link_9" file="base_link_9.stl"/>
+    <mesh name="base_link_10" file="base_link_10.stl"/>
+    <mesh name="base_link_11" file="base_link_11.stl"/>
+    <mesh name="base_link_12" file="base_link_12.stl"/>
+    <mesh name="base_link_13" file="base_link_13.stl"/>
+    <mesh name="base_link_14" file="base_link_14.stl"/>
+    <mesh name="base_link_15" file="base_link_15.stl"/>
+    <mesh name="base_link_16" file="base_link_16.stl"/>
+    <mesh name="gantry_1" file="gantry_1.stl"/>
+    <mesh name="gantry_2" file="gantry_2.stl"/>
+    <mesh name="gantry_3" file="gantry_3.stl"/>
+    <mesh name="gantry_4" file="gantry_4.stl"/>
+    <mesh name="gantry_5" file="gantry_5.stl"/>
+    <mesh name="gantry_6" file="gantry_6.stl"/>
+    <mesh name="gantry_7" file="gantry_7.stl"/>
+    <mesh name="gantry_8" file="gantry_8.stl"/>
+    <mesh name="gantry_9" file="gantry_9.stl"/>
+    <mesh name="gantry_10" file="gantry_10.stl"/>
+    <mesh name="gantry_11" file="gantry_11.stl"/>
+    <mesh name="gantry_12" file="gantry_12.stl"/>
+    <mesh name="gantry_13" file="gantry_13.stl"/>
+    <mesh name="gantry_14" file="gantry_14.stl"/>
+    <mesh name="carriage_1" file="carriage_1.stl"/>
+    <mesh name="carriage_2" file="carriage_2.stl"/>
+    <mesh name="carriage_3" file="carriage_3.stl"/>
+    <mesh name="carriage_4" file="carriage_4.stl"/>
+    <mesh name="tool_head_1" file="tool_head_1.stl"/>
+    <mesh name="tool_head_2" file="tool_head_2.stl"/>
+    <mesh name="tool_head_3" file="tool_head_3.stl"/>
+    <mesh name="tool_head_4" file="tool_head_4.stl"/>
+    <mesh name="tool_head_5" file="tool_head_5.stl"/>
+    <mesh name="tool_head_6" file="tool_head_6.stl"/>
+    <mesh name="tool_head_7" file="tool_head_7.stl"/>
+    <mesh name="tool_head_8" file="tool_head_8.stl"/>
+    <mesh name="tool_head_9" file="tool_head_9.stl"/>
+    <mesh name="tool_head_10" file="tool_head_10.stl"/>
+  </asset>
+  <worldbody>
+    <body name="base_link" pos="0 0 0" quat="1 0 0 0">
+      <inertial pos="-0.0101507102361 0.00567882251561 0.121595744827" mass="6.93275944717" fullinertia="0.239665387835 0.326338998222 0.348700292826 0.00701472281221 0.0114130171941 -0.006664940519"/>
+      <geom type="mesh" mesh="base_link_1" material="color_dfe5ea" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_2" material="color_d6b88e" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_3" material="color_e5483c" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_4" material="color_3fb950" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_5" material="color_3d8bfd" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_6" material="color_f2c230" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_7" material="color_c3c8ce" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_8" material="color_f08a24" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_9" material="color_232427" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_10" material="color_b7bcc2" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_11" material="color_ebe9e2" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_12" material="color_d2a33a" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_13" material="color_b8bdc3" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_14" material="color_c8ccd2" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_15" material="color_2a2b2e" contype="1" conaffinity="0"/>
+      <geom type="mesh" mesh="base_link_16" material="color_1d1e20" contype="1" conaffinity="0"/>
+      <body name="gantry" pos="0.26 0.03 0.317" quat="0.5 -0.5 -0.5 -0.5">
+        <joint name="axis_y" type="slide" axis="0 0 1" range="-0.11 0.12" damping="334.280677163"/>
+        <inertial pos="0.0259543408167 -0.213149212453 -0.0302603549579" mass="1.54957816866" fullinertia="0.0682024855776 0.00118213530089 0.0687736172514 -0.00270462735528 -0.000138102442707 -0.00140053706112"/>
+        <geom type="mesh" mesh="gantry_1" material="color_b4b9bf" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="gantry_2" material="color_1f2023" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="gantry_3" material="color_a8322a" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="gantry_4" material="color_c9ced5" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="gantry_5" material="color_dfe5ea" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="gantry_6" material="color_c3c8ce" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="gantry_7" material="color_232427" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="gantry_8" material="color_b7bcc2" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="gantry_9" material="color_ebe9e2" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="gantry_10" material="color_d2a33a" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="gantry_11" material="color_b8bdc3" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="gantry_12" material="color_c8ccd2" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="gantry_13" material="color_2a2b2e" contype="1" conaffinity="0"/>
+        <geom type="mesh" mesh="gantry_14" material="color_1d1e20" contype="1" conaffinity="0"/>
+        <body name="carriage" pos="0.024 -0.22 -0.057" quat="0 0 0.707106781187 0.707106781187">
+          <joint name="axis_x" type="slide" axis="0 0 1" range="-0.18 0.18" damping="183.42527477"/>
+          <inertial pos="-0.000587455165986 0.0000971031597396 -0.0400095983455" mass="0.302176057697" fullinertia="0.000123851597576 0.000324735033876 0.000219378369942 9.80399243656e-7 -1.55201651512e-7 -2.81637053897e-10"/>
+          <geom type="mesh" mesh="carriage_1" material="color_b4b9bf" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="carriage_2" material="color_1f2023" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="carriage_3" material="color_a8322a" contype="1" conaffinity="0"/>
+          <geom type="mesh" mesh="carriage_4" material="color_c9ced5" contype="1" conaffinity="0"/>
+          <body name="tool_head" pos="0.171 -0.055 -0.04" quat="0.707106781187 0 -0.707106781187 0">
+            <joint name="axis_z" type="slide" axis="0 0 1" range="-0.09 0.04" damping="109.614036408"/>
+            <inertial pos="0.000861787317088 0.0322886513472 0.140304890387" mass="0.365380121361" fullinertia="0.00376532323174 0.00375300590199 0.0000647186163023 0.00000338315245766 0.00005106004496 -0.000163756012297"/>
+            <geom type="mesh" mesh="tool_head_1" material="color_dfe5ea" contype="1" conaffinity="0"/>
+            <geom type="mesh" mesh="tool_head_2" material="color_c3c8ce" contype="1" conaffinity="0"/>
+            <geom type="mesh" mesh="tool_head_3" material="color_f08a24" contype="1" conaffinity="0"/>
+            <geom type="mesh" mesh="tool_head_4" material="color_2b5fa8" contype="1" conaffinity="0"/>
+            <geom type="mesh" mesh="tool_head_5" material="color_1d6a3a" contype="1" conaffinity="0"/>
+            <geom type="mesh" mesh="tool_head_6" material="color_c3c7cc" contype="1" conaffinity="0"/>
+            <geom type="mesh" mesh="tool_head_7" material="color_1c1d20" contype="1" conaffinity="0"/>
+            <geom type="mesh" mesh="tool_head_8" material="color_24324a" contype="1" conaffinity="0"/>
+            <geom type="mesh" mesh="tool_head_9" material="color_c98a2b" contype="1" conaffinity="0"/>
+            <geom type="mesh" mesh="tool_head_10" material="color_2a2b2e" contype="1" conaffinity="0"/>
+            <site name="top_camera" pos="0.0360000002441 0.0209999997559 -0.0319999996185" quat="0.707106781187 0 0.707106781187 0" size="0.005" group="4"/>
+            <camera name="top_camera" mode="fixed" pos="0.0360000002441 0.0209999997559 -0.0319999996185" xyaxes="0 -1 0 1 0 0" fovy="40.9522057525" resolution="640 368"/>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <position name="axis_y" joint="axis_y" kp="12600" ctrlrange="-0.11 0.12" forcerange="-63 63"/>
+    <position name="axis_x" joint="axis_x" kp="12600" ctrlrange="-0.18 0.18" forcerange="-63 63"/>
+    <position name="axis_z" joint="axis_z" kp="8221.05273062" ctrlrange="-0.09 0.04" forcerange="-63 63"/>
+  </actuator>
+</mujoco>

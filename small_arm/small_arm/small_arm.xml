@@ -1,0 +1,32 @@
+<!-- small_arm, exported from ProtoJoint. Units: meters, radians, kilograms, kg*m^2. A body's frame is its joint's frame; the meshes are in it. The links collide with the world but not with one another (contype 1, conaffinity 0). -->
+<mujoco model="small_arm">
+  <compiler angle="radian" meshdir="meshes" autolimits="true"/>
+  <asset>
+    <material name="color_6f9fe0" rgba="0.435294117647 0.623529411765 0.878431372549 1"/>
+    <material name="color_ff8c1a" rgba="1 0.549019607843 0.101960784314 1"/>
+    <material name="color_eef2f6" rgba="0.933333333333 0.949019607843 0.964705882353 1"/>
+    <mesh name="small_arm" file="small_arm.stl"/>
+    <mesh name="shoulder" file="shoulder.stl"/>
+    <mesh name="upper_arm" file="upper_arm.stl"/>
+  </asset>
+  <worldbody>
+    <body name="small_arm" pos="0 0 0" quat="1 0 0 0">
+      <inertial pos="0 0 0.01" mass="0.83126541614" fullinertia="0.00104600898198 0.00104600898198 0.00203660026954 0 0 0"/>
+      <geom type="mesh" mesh="small_arm" material="color_6f9fe0" contype="1" conaffinity="0"/>
+      <body name="shoulder" pos="0 0 0.01" quat="0.707106781187 0 0 -0.707106781187">
+        <joint name="shoulder_pan" type="hinge" axis="0 0 1" range="-2.61799387799 2.61799387799" damping="0.772665191801"/>
+        <inertial pos="0 0 0.0593057115521" mass="0.302987965197" fullinertia="0.000316333567475 0.000314935835204 0.00012764271777 0 0 0"/>
+        <geom type="mesh" mesh="shoulder" material="color_ff8c1a" contype="1" conaffinity="0"/>
+        <body name="upper_arm" pos="0.045 0 0.09" quat="0.707106781187 0 0.707106781187 0">
+          <joint name="shoulder_lift" type="hinge" axis="0 0 1" range="-0.523598775598 2.09439510239" damping="0.635432375657"/>
+          <inertial pos="0 0.07 -0.01" mass="0.279385487763" fullinertia="0.00073667180902 0.000031072918982 0.000749119028818 0 0 0"/>
+          <geom type="mesh" mesh="upper_arm" material="color_eef2f6" contype="1" conaffinity="0"/>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <position name="shoulder_pan" joint="shoulder_pan" kp="57.9498893851" ctrlrange="-2.61799387799 2.61799387799" forcerange="-10 10"/>
+    <position name="shoulder_lift" joint="shoulder_lift" kp="47.6574281742" ctrlrange="-0.523598775598 2.09439510239" forcerange="-10 10"/>
+  </actuator>
+</mujoco>
