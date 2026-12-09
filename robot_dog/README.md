@@ -6,7 +6,7 @@ Blog post: [12-servo robot dog: CAD to MuJoCo and Gazebo](https://protojoint.ai/
 
 ## Files
 
-- `robot_dog.protojoint.json`: the design. Open https://protojoint.ai/app/, click **Open** and pick this file. It holds the sketches, features, parts and joints, so you can change it and export again.
+- `robot_dog.protojoint.json`: the design. Open https://protojoint.ai/app/, click **Open ▾ › Open file…** and pick this file. It holds the sketches, features, parts and joints, so you can change it and export again.
 - `robot_dog/`: the ROS 2 package exported from the design: the URDF, the meshes, launch files for RViz and Gazebo, an SDF model, and an MJCF model (`robot_dog.xml`, `scene.xml`) for MuJoCo.
 
 ## Run it
