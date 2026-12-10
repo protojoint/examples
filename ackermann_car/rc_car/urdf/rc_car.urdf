@@ -1,0 +1,231 @@
+<?xml version="1.0"?>
+<!-- rc_car, exported from ProtoJoint. Units: meters, radians, kilograms, kg*m^2. Each link's frame is its joint's frame; the meshes are in it. -->
+<robot name="rc_car">
+  <material name="color_b9c6d2">
+    <color rgba="0.725490196078 0.776470588235 0.823529411765 1"/>
+  </material>
+  <link name="Chassis">
+    <inertial>
+      <origin xyz="0 0 0.055" rpy="0 0 0"/>
+      <mass value="3.888"/>
+      <inertia ixx="0.0113076" ixy="0" ixz="0" iyy="0.0428004" iyz="0" izz="0.052488"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://rc_car/meshes/Chassis.stl"/>
+      </geometry>
+      <material name="color_b9c6d2"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://rc_car/meshes/Chassis.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="WHEEL_RL">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="0.211452431396"/>
+      <inertia ixx="0.000147639825964" ixy="0" ixz="0" iyy="0.000147639825964" iyz="0" izz="0.000263561787219"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://rc_car/meshes/WHEEL_RL.stl"/>
+      </geometry>
+      <material name="color_b9c6d2"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://rc_car/meshes/WHEEL_RL.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="WHEEL_RR">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="0.211452431396"/>
+      <inertia ixx="0.000147639825964" ixy="0" ixz="0" iyy="0.000147639825964" iyz="0" izz="0.000263561787219"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://rc_car/meshes/WHEEL_RR.stl"/>
+      </geometry>
+      <material name="color_b9c6d2"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://rc_car/meshes/WHEEL_RR.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="Knuckle_left">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="0.00784"/>
+      <inertia ixx="0.00000117338666667" ixy="0" ixz="0" iyy="0.00000117338666667" iyz="0" izz="2.56106666667e-7"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://rc_car/meshes/Knuckle_left.stl"/>
+      </geometry>
+      <material name="color_b9c6d2"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://rc_car/meshes/Knuckle_left.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="Knuckle_right">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="0.00784"/>
+      <inertia ixx="0.00000117338666667" ixy="0" ixz="0" iyy="0.00000117338666667" iyz="0" izz="2.56106666667e-7"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://rc_car/meshes/Knuckle_right.stl"/>
+      </geometry>
+      <material name="color_b9c6d2"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://rc_car/meshes/Knuckle_right.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="Wheel_FL">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="0.211452431396"/>
+      <inertia ixx="0.000147639825964" ixy="0" ixz="0" iyy="0.000147639825964" iyz="0" izz="0.000263561787219"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://rc_car/meshes/Wheel_FL.stl"/>
+      </geometry>
+      <material name="color_b9c6d2"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://rc_car/meshes/Wheel_FL.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="Wheel_FR">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="0.211452431396"/>
+      <inertia ixx="0.000147639825964" ixy="0" ixz="0" iyy="0.000147639825964" iyz="0" izz="0.000263561787219"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://rc_car/meshes/Wheel_FR.stl"/>
+      </geometry>
+      <material name="color_b9c6d2"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://rc_car/meshes/Wheel_FR.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- base_footprint: the Ackermann steering's odometry frame (REP 105), on the ground under the driven wheels' axle, x forward, z up; the root of the tree -->
+  <link name="base_footprint"/>
+  <joint name="wheel_rl" type="continuous">
+    <parent link="Chassis"/>
+    <child link="WHEEL_RL"/>
+    <origin xyz="-0.13 0.11 0.05" rpy="-1.57079632679 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="40"/>
+  </joint>
+  <!-- wheel_rr: its axis reversed, so that the Ackermann steering turns it forward for a forward speed -->
+  <joint name="wheel_rr" type="continuous">
+    <parent link="Chassis"/>
+    <child link="WHEEL_RR"/>
+    <origin xyz="-0.13 -0.11 0.05" rpy="1.57079632679 0 0"/>
+    <axis xyz="0 0 -1"/>
+    <limit effort="10" velocity="40"/>
+  </joint>
+  <joint name="steer_left" type="revolute">
+    <parent link="Chassis"/>
+    <child link="Knuckle_left"/>
+    <origin xyz="0.13 0.09 0.05" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-0.5" upper="0.5" effort="10" velocity="2"/>
+  </joint>
+  <joint name="steer_right" type="revolute">
+    <parent link="Chassis"/>
+    <child link="Knuckle_right"/>
+    <origin xyz="0.13 -0.09 0.05" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-0.5" upper="0.5" effort="10" velocity="2"/>
+  </joint>
+  <joint name="wheel_fl" type="continuous">
+    <parent link="Knuckle_left"/>
+    <child link="Wheel_FL"/>
+    <origin xyz="0 -0.02 0" rpy="1.57079632679 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="40"/>
+  </joint>
+  <joint name="wheel_fr" type="continuous">
+    <parent link="Knuckle_right"/>
+    <child link="Wheel_FR"/>
+    <origin xyz="0 0.02 0" rpy="-1.57079632679 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="40"/>
+  </joint>
+  <joint name="base_footprint_joint" type="fixed">
+    <parent link="base_footprint"/>
+    <child link="Chassis"/>
+    <origin xyz="0.13 0 0" rpy="0 0 0"/>
+  </joint>
+  <gazebo reference="Chassis">
+    <mu1>0</mu1>
+    <mu2>0</mu2>
+  </gazebo>
+  <gazebo reference="Knuckle_left">
+    <mu1>0</mu1>
+    <mu2>0</mu2>
+  </gazebo>
+  <gazebo reference="Knuckle_right">
+    <mu1>0</mu1>
+    <mu2>0</mu2>
+  </gazebo>
+  <!-- Gazebo: the joint states published, every joint held and moved by a position servo (launch/gazebo.launch.py bridges their topics) -->
+  <gazebo>
+    <plugin filename="gz-sim-joint-state-publisher-system" name="gz::sim::systems::JointStatePublisher"/>
+    <plugin filename="gz-sim-ackermann-steering-system" name="gz::sim::systems::AckermannSteering">
+      <left_joint>wheel_rl</left_joint>
+      <right_joint>wheel_rr</right_joint>
+      <left_steering_joint>steer_left</left_steering_joint>
+      <right_steering_joint>steer_right</right_steering_joint>
+      <kingpin_width>0.18</kingpin_width>
+      <steering_limit>0.477345</steering_limit>
+      <steer_p_gain>80</steer_p_gain>
+      <wheel_base>0.26</wheel_base>
+      <wheel_separation>0.22</wheel_separation>
+      <wheel_radius>0.05</wheel_radius>
+      <odom_publish_frequency>50</odom_publish_frequency>
+      <topic>/model/rc_car/cmd_vel</topic>
+      <odom_topic>/model/rc_car/odometry</odom_topic>
+      <tf_topic>/model/rc_car/tf</tf_topic>
+      <frame_id>odom</frame_id>
+      <child_frame_id>base_footprint</child_frame_id>
+    </plugin>
+  </gazebo>
+</robot>

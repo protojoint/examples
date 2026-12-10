@@ -4,6 +4,7 @@ Designs and robot packages from the [ProtoJoint blog](https://protojoint.ai/blog
 
 | Folder | What it is | Blog post |
 |---|---|---|
+| [`ackermann_car/`](ackermann_car/) | A small Ackermann car: ROS 2 package and the steering step test in Gazebo | [ackermann-steering-lags-gazebo](https://protojoint.ai/blog/ackermann-steering-lags-gazebo/) |
 | [`arm6/`](arm6/) | A six-servo desk arm: design, ROS 2 package, MuJoCo model | [desktop-robot-arm-cad-to-gazebo](https://protojoint.ai/blog/desktop-robot-arm-cad-to-gazebo/) |
 | [`dh_arm/`](dh_arm/) | A five-joint desk arm and two scripts that work out its DH parameters | [dh-parameters-from-step-model](https://protojoint.ai/blog/dh-parameters-from-step-model/) |
 | [`double_geneva_spherical/`](double_geneva_spherical/) | A double spherical Geneva drive: design and seven STL parts | [double-spherical-geneva-printed](https://protojoint.ai/blog/double-spherical-geneva-printed/) |
