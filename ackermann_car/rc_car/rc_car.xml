@@ -1,0 +1,59 @@
+<!-- rc_car, exported from ProtoJoint. Units: meters, radians, kilograms, kg*m^2. A body's frame is its joint's frame; the meshes are in it. The links collide with the world but not with one another (contype 1, conaffinity 0). -->
+<mujoco model="rc_car">
+  <compiler angle="radian" meshdir="meshes" autolimits="true"/>
+  <asset>
+    <material name="color_b9c6d2" rgba="0.725490196078 0.776470588235 0.823529411765 1"/>
+    <mesh name="Chassis" file="Chassis.stl"/>
+    <mesh name="WHEEL_RL" file="WHEEL_RL.stl"/>
+    <mesh name="WHEEL_RR" file="WHEEL_RR.stl"/>
+    <mesh name="Knuckle_left" file="Knuckle_left.stl"/>
+    <mesh name="Wheel_FL" file="Wheel_FL.stl"/>
+    <mesh name="Knuckle_right" file="Knuckle_right.stl"/>
+    <mesh name="Wheel_FR" file="Wheel_FR.stl"/>
+  </asset>
+  <worldbody>
+    <body name="Chassis" pos="0 0 0" quat="1 0 0 0">
+      <freejoint name="Chassis_free"/>
+      <inertial pos="0 0 0.055" mass="3.888" fullinertia="0.0113076 0.0428004 0.052488 0 0 0"/>
+      <geom type="mesh" mesh="Chassis" material="color_b9c6d2" contype="1" conaffinity="0"/>
+      <body name="WHEEL_RL" pos="-0.13 0.11 0.05" quat="0.707106781187 -0.707106781187 0 0">
+        <joint name="wheel_rl" type="hinge" axis="0 0 1" damping="0.0790685361658"/>
+        <inertial pos="0 0 0" mass="0.211452431396" fullinertia="0.000147639825964 0.000147639825964 0.000263561787219 0 0 0"/>
+        <geom type="mesh" mesh="WHEEL_RL" material="color_b9c6d2" contype="1" conaffinity="0"/>
+      </body>
+      <body name="WHEEL_RR" pos="-0.13 -0.11 0.05" quat="0.707106781187 0.707106781187 0 0">
+        <joint name="wheel_rr" type="hinge" axis="0 0 1" damping="0.0790685361658"/>
+        <inertial pos="0 0 0" mass="0.211452431396" fullinertia="0.000147639825964 0.000147639825964 0.000263561787219 0 0 0"/>
+        <geom type="mesh" mesh="WHEEL_RR" material="color_b9c6d2" contype="1" conaffinity="0"/>
+      </body>
+      <body name="Knuckle_left" pos="0.13 0.09 0.05" quat="1 0 0 0">
+        <joint name="steer_left" type="hinge" axis="0 0 1" range="-0.5 0.5" damping="0.0697430715569"/>
+        <inertial pos="0 0 0" mass="0.00784" fullinertia="0.00000117338666667 0.00000117338666667 2.56106666667e-7 0 0 0"/>
+        <geom type="mesh" mesh="Knuckle_left" material="color_b9c6d2" contype="1" conaffinity="0"/>
+        <body name="Wheel_FL" pos="0 -0.02 0" quat="0.707106781187 0.707106781187 0 0">
+          <joint name="wheel_fl" type="hinge" axis="0 0 1" damping="0.0790685361658"/>
+          <inertial pos="0 0 0" mass="0.211452431396" fullinertia="0.000147639825964 0.000147639825964 0.000263561787219 0 0 0"/>
+          <geom type="mesh" mesh="Wheel_FL" material="color_b9c6d2" contype="1" conaffinity="0"/>
+        </body>
+      </body>
+      <body name="Knuckle_right" pos="0.13 -0.09 0.05" quat="1 0 0 0">
+        <joint name="steer_right" type="hinge" axis="0 0 1" range="-0.5 0.5" damping="0.0697430715569"/>
+        <inertial pos="0 0 0" mass="0.00784" fullinertia="0.00000117338666667 0.00000117338666667 2.56106666667e-7 0 0 0"/>
+        <geom type="mesh" mesh="Knuckle_right" material="color_b9c6d2" contype="1" conaffinity="0"/>
+        <body name="Wheel_FR" pos="0 0.02 0" quat="0.707106781187 -0.707106781187 0 0">
+          <joint name="wheel_fr" type="hinge" axis="0 0 1" damping="0.0790685361658"/>
+          <inertial pos="0 0 0" mass="0.211452431396" fullinertia="0.000147639825964 0.000147639825964 0.000263561787219 0 0 0"/>
+          <geom type="mesh" mesh="Wheel_FR" material="color_b9c6d2" contype="1" conaffinity="0"/>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <position name="wheel_rl" joint="wheel_rl" kp="5.93014021243" forcerange="-10 10"/>
+    <position name="wheel_rr" joint="wheel_rr" kp="5.93014021243" forcerange="-10 10"/>
+    <position name="steer_left" joint="steer_left" kp="5.23073036677" ctrlrange="-0.5 0.5" forcerange="-10 10"/>
+    <position name="wheel_fl" joint="wheel_fl" kp="5.93014021243" forcerange="-10 10"/>
+    <position name="steer_right" joint="steer_right" kp="5.23073036677" ctrlrange="-0.5 0.5" forcerange="-10 10"/>
+    <position name="wheel_fr" joint="wheel_fr" kp="5.93014021243" forcerange="-10 10"/>
+  </actuator>
+</mujoco>
