@@ -1,0 +1,664 @@
+{
+  "app": "protojoint",
+  "version": 1,
+  "name": "FiveBarLoader",
+  "units": "mm",
+  "nextId": 16,
+  "rollTo": null,
+  "analysis": {
+    "load": {
+      "equip": 2000,
+      "dist": "top",
+      "dyn": 1.5,
+      "extra": 0,
+      "lat": 0,
+      "selfw": true,
+      "sup": "pin"
+    },
+    "mat": {
+      "E": 69000,
+      "fy": 240,
+      "sf": 2.5,
+      "dlim": 360,
+      "K": 1,
+      "conn": "ic2"
+    },
+    "supports": [],
+    "loads": []
+  },
+  "components": [
+    {
+      "id": 0,
+      "name": "Root",
+      "T": {
+        "p": [
+          0,
+          0,
+          0
+        ],
+        "q": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "hidden": false
+    },
+    {
+      "id": 1,
+      "name": "frame",
+      "T": {
+        "p": [
+          0,
+          0,
+          0
+        ],
+        "q": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "hidden": false,
+      "grounded": true
+    },
+    {
+      "id": 3,
+      "name": "left_drive",
+      "T": {
+        "p": [
+          0,
+          0,
+          0
+        ],
+        "q": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "hidden": false
+    },
+    {
+      "id": 5,
+      "name": "right_drive",
+      "T": {
+        "p": [
+          0,
+          0,
+          0
+        ],
+        "q": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "hidden": false
+    },
+    {
+      "id": 7,
+      "name": "left_coupler",
+      "T": {
+        "p": [
+          0,
+          0,
+          0
+        ],
+        "q": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "hidden": false
+    },
+    {
+      "id": 9,
+      "name": "right_coupler",
+      "T": {
+        "p": [
+          0,
+          0,
+          0
+        ],
+        "q": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "hidden": false
+    }
+  ],
+  "activeComp": 0,
+  "hidden": [],
+  "joints": [
+    {
+      "type": "revolute",
+      "name": "left_motor",
+      "child": {
+        "comp": 3,
+        "origin": {
+          "p": [
+            -60,
+            0,
+            0
+          ],
+          "z": [
+            0,
+            1,
+            0
+          ],
+          "x": [
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "parent": {
+        "comp": 1,
+        "origin": {
+          "p": [
+            -60,
+            0,
+            0
+          ],
+          "z": [
+            0,
+            1,
+            0
+          ],
+          "x": [
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "dofs": {
+        "ang": 0,
+        "d": 0,
+        "dx": 0,
+        "dy": 0
+      },
+      "limits": {
+        "angMin": -1.5,
+        "angMax": 1.5
+      },
+      "flip": false,
+      "locked": false,
+      "suppressed": false,
+      "align": {
+        "off": [
+          0,
+          0,
+          0
+        ],
+        "ang": 0
+      },
+      "asBuilt": true,
+      "id": 11
+    },
+    {
+      "type": "revolute",
+      "name": "right_motor",
+      "child": {
+        "comp": 5,
+        "origin": {
+          "p": [
+            60,
+            0,
+            0
+          ],
+          "z": [
+            0,
+            1,
+            0
+          ],
+          "x": [
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "parent": {
+        "comp": 1,
+        "origin": {
+          "p": [
+            60,
+            0,
+            0
+          ],
+          "z": [
+            0,
+            1,
+            0
+          ],
+          "x": [
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "dofs": {
+        "ang": 0,
+        "d": 0,
+        "dx": 0,
+        "dy": 0
+      },
+      "limits": {
+        "angMin": -1.5,
+        "angMax": 1.5
+      },
+      "flip": false,
+      "locked": false,
+      "suppressed": false,
+      "align": {
+        "off": [
+          0,
+          0,
+          0
+        ],
+        "ang": 0
+      },
+      "asBuilt": true,
+      "id": 12
+    },
+    {
+      "type": "revolute",
+      "name": "left_elbow",
+      "child": {
+        "comp": 7,
+        "origin": {
+          "p": [
+            -100,
+            0,
+            80
+          ],
+          "z": [
+            0,
+            1,
+            0
+          ],
+          "x": [
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "parent": {
+        "comp": 3,
+        "origin": {
+          "p": [
+            -100,
+            0,
+            80
+          ],
+          "z": [
+            0,
+            1,
+            0
+          ],
+          "x": [
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "dofs": {
+        "ang": 0,
+        "d": 0,
+        "dx": 0,
+        "dy": 0
+      },
+      "limits": {
+        "angMin": -1.5,
+        "angMax": 1.5
+      },
+      "flip": false,
+      "locked": false,
+      "suppressed": false,
+      "align": {
+        "off": [
+          0,
+          0,
+          0
+        ],
+        "ang": 0
+      },
+      "asBuilt": true,
+      "id": 13
+    },
+    {
+      "type": "revolute",
+      "name": "right_elbow",
+      "child": {
+        "comp": 9,
+        "origin": {
+          "p": [
+            100,
+            0,
+            80
+          ],
+          "z": [
+            0,
+            1,
+            0
+          ],
+          "x": [
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "parent": {
+        "comp": 5,
+        "origin": {
+          "p": [
+            100,
+            0,
+            80
+          ],
+          "z": [
+            0,
+            1,
+            0
+          ],
+          "x": [
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "dofs": {
+        "ang": 0,
+        "d": 0,
+        "dx": 0,
+        "dy": 0
+      },
+      "limits": {
+        "angMin": -1.5,
+        "angMax": 1.5
+      },
+      "flip": false,
+      "locked": false,
+      "suppressed": false,
+      "align": {
+        "off": [
+          0,
+          0,
+          0
+        ],
+        "ang": 0
+      },
+      "asBuilt": true,
+      "id": 14
+    },
+    {
+      "type": "revolute",
+      "name": "tip_pin",
+      "child": {
+        "comp": 9,
+        "origin": {
+          "p": [
+            0,
+            0,
+            150
+          ],
+          "z": [
+            0,
+            1,
+            0
+          ],
+          "x": [
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "parent": {
+        "comp": 7,
+        "origin": {
+          "p": [
+            0,
+            0,
+            150
+          ],
+          "z": [
+            0,
+            1,
+            0
+          ],
+          "x": [
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "dofs": {
+        "ang": 0,
+        "d": 0,
+        "dx": 0,
+        "dy": 0
+      },
+      "limits": {
+        "angMin": -1.5,
+        "angMax": 1.5
+      },
+      "flip": false,
+      "locked": false,
+      "suppressed": false,
+      "align": {
+        "off": [
+          0,
+          0,
+          0
+        ],
+        "ang": 0
+      },
+      "asBuilt": true,
+      "id": 15
+    }
+  ],
+  "links": [],
+  "params": [],
+  "sections": [],
+  "features": [
+    {
+      "type": "box",
+      "name": "frame",
+      "plane": {
+        "origin": [
+          -60,
+          3,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0
+        ],
+        "y": [
+          0,
+          0,
+          1
+        ],
+        "name": ""
+      },
+      "faceRef": null,
+      "planeRef": null,
+      "corner": [
+        0,
+        -11
+      ],
+      "length": 120,
+      "width": 22,
+      "height": 6,
+      "op": "new",
+      "exclude": [],
+      "suppressed": false,
+      "comp": 1,
+      "id": 2
+    },
+    {
+      "type": "box",
+      "name": "left_drive",
+      "plane": {
+        "origin": [
+          -60,
+          3,
+          0
+        ],
+        "x": [
+          -0.4472135954999579,
+          0,
+          0.8944271909999159
+        ],
+        "y": [
+          -0.8944271909999159,
+          0,
+          -0.4472135954999579
+        ],
+        "name": ""
+      },
+      "faceRef": null,
+      "planeRef": null,
+      "corner": [
+        0,
+        -4
+      ],
+      "length": 89.44271909999159,
+      "width": 8,
+      "height": 6,
+      "op": "new",
+      "exclude": [],
+      "suppressed": false,
+      "comp": 3,
+      "id": 4
+    },
+    {
+      "type": "box",
+      "name": "right_drive",
+      "plane": {
+        "origin": [
+          60,
+          3,
+          0
+        ],
+        "x": [
+          0.4472135954999579,
+          0,
+          0.8944271909999159
+        ],
+        "y": [
+          -0.8944271909999159,
+          0,
+          0.4472135954999579
+        ],
+        "name": ""
+      },
+      "faceRef": null,
+      "planeRef": null,
+      "corner": [
+        0,
+        -4
+      ],
+      "length": 89.44271909999159,
+      "width": 8,
+      "height": 6,
+      "op": "new",
+      "exclude": [],
+      "suppressed": false,
+      "comp": 5,
+      "id": 6
+    },
+    {
+      "type": "box",
+      "name": "left_coupler",
+      "plane": {
+        "origin": [
+          -100,
+          3,
+          80
+        ],
+        "x": [
+          0.8192319205190405,
+          0,
+          0.5734623443633283
+        ],
+        "y": [
+          -0.5734623443633283,
+          0,
+          0.8192319205190405
+        ],
+        "name": ""
+      },
+      "faceRef": null,
+      "planeRef": null,
+      "corner": [
+        0,
+        -4
+      ],
+      "length": 122.06555615733703,
+      "width": 8,
+      "height": 6,
+      "op": "new",
+      "exclude": [],
+      "suppressed": false,
+      "comp": 7,
+      "id": 8
+    },
+    {
+      "type": "box",
+      "name": "right_coupler",
+      "plane": {
+        "origin": [
+          100,
+          3,
+          80
+        ],
+        "x": [
+          -0.8192319205190405,
+          0,
+          0.5734623443633283
+        ],
+        "y": [
+          -0.5734623443633283,
+          0,
+          -0.8192319205190405
+        ],
+        "name": ""
+      },
+      "faceRef": null,
+      "planeRef": null,
+      "corner": [
+        0,
+        -4
+      ],
+      "length": 122.06555615733703,
+      "width": 8,
+      "height": 6,
+      "op": "new",
+      "exclude": [],
+      "suppressed": false,
+      "comp": 9,
+      "id": 10
+    }
+  ]
+}

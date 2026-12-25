@@ -1,0 +1,363 @@
+<?xml version="1.0"?>
+<!-- linear_gripper, exported from ProtoJoint. Units: meters, radians, kilograms, kg*m^2. Each link's frame is its joint's frame; the meshes are in it. -->
+<robot name="linear_gripper">
+  <material name="color_52617a">
+    <color rgba="0.321568627451 0.380392156863 0.478431372549 1"/>
+  </material>
+  <material name="color_a1acb9">
+    <color rgba="0.63137254902 0.674509803922 0.725490196078 1"/>
+  </material>
+  <material name="color_6e7e92">
+    <color rgba="0.43137254902 0.494117647059 0.572549019608 1"/>
+  </material>
+  <material name="color_38475a">
+    <color rgba="0.219607843137 0.278431372549 0.352941176471 1"/>
+  </material>
+  <material name="color_45576d">
+    <color rgba="0.270588235294 0.341176470588 0.427450980392 1"/>
+  </material>
+  <material name="color_a6b9cb">
+    <color rgba="0.650980392157 0.725490196078 0.796078431373 1"/>
+  </material>
+  <material name="color_394657">
+    <color rgba="0.223529411765 0.274509803922 0.341176470588 1"/>
+  </material>
+  <material name="color_426078">
+    <color rgba="0.258823529412 0.376470588235 0.470588235294 1"/>
+  </material>
+  <material name="color_b8c6d2">
+    <color rgba="0.721568627451 0.776470588235 0.823529411765 1"/>
+  </material>
+  <material name="color_187d86">
+    <color rgba="0.0941176470588 0.490196078431 0.525490196078 1"/>
+  </material>
+  <material name="color_acbac6">
+    <color rgba="0.674509803922 0.729411764706 0.776470588235 1"/>
+  </material>
+  <material name="color_8394a8">
+    <color rgba="0.513725490196 0.580392156863 0.658823529412 1"/>
+  </material>
+  <material name="color_65748a">
+    <color rgba="0.396078431373 0.454901960784 0.541176470588 1"/>
+  </material>
+  <material name="color_cbd3dd">
+    <color rgba="0.796078431373 0.827450980392 0.866666666667 1"/>
+  </material>
+  <material name="color_e69938">
+    <color rgba="0.901960784314 0.6 0.219607843137 1"/>
+  </material>
+  <link name="Fixed_wrist">
+    <inertial>
+      <origin xyz="0.00000834721300266 0.00775688062195 -0.0423304863968" rpy="0 0 0"/>
+      <mass value="0.209015991281"/>
+      <inertia ixx="0.000231796767868" ixy="6.97785869611e-8" ixz="-9.98467958161e-8" iyy="0.000201715268741" iyz="-0.000012203035843" izz="0.00024404481479"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Fixed_wrist_1.stl"/>
+      </geometry>
+      <material name="color_52617a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Fixed_wrist_1.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Fixed_wrist_2.stl"/>
+      </geometry>
+      <material name="color_a1acb9"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Fixed_wrist_2.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Fixed_wrist_3.stl"/>
+      </geometry>
+      <material name="color_6e7e92"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Fixed_wrist_3.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Fixed_wrist_4.stl"/>
+      </geometry>
+      <material name="color_38475a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Fixed_wrist_4.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Fixed_wrist_5.stl"/>
+      </geometry>
+      <material name="color_45576d"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Fixed_wrist_5.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Fixed_wrist_6.stl"/>
+      </geometry>
+      <material name="color_a6b9cb"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Fixed_wrist_6.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Fixed_wrist_7.stl"/>
+      </geometry>
+      <material name="color_394657"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Fixed_wrist_7.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Fixed_wrist_8.stl"/>
+      </geometry>
+      <material name="color_426078"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Fixed_wrist_8.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Fixed_wrist_9.stl"/>
+      </geometry>
+      <material name="color_b8c6d2"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Fixed_wrist_9.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="Left_finger">
+    <inertial>
+      <origin xyz="-0.030343387207 -0.000399596125191 -0.00361609785395" rpy="0 0 0"/>
+      <mass value="0.0366076918072"/>
+      <inertia ixx="0.00000472805865099" ixy="4.47208436954e-7" ixz="-0.00000301813519616" iyy="0.0000188317977647" iyz="5.28881064493e-8" izz="0.0000197256743677"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Left_finger_1.stl"/>
+      </geometry>
+      <material name="color_187d86"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Left_finger_1.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Left_finger_2.stl"/>
+      </geometry>
+      <material name="color_acbac6"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Left_finger_2.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Left_finger_3.stl"/>
+      </geometry>
+      <material name="color_8394a8"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Left_finger_3.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Left_finger_4.stl"/>
+      </geometry>
+      <material name="color_65748a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Left_finger_4.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Left_finger_5.stl"/>
+      </geometry>
+      <material name="color_cbd3dd"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Left_finger_5.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Left_finger_6.stl"/>
+      </geometry>
+      <material name="color_e69938"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Left_finger_6.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="Right_finger">
+    <inertial>
+      <origin xyz="0.0305642409223 0.000300164242526 -0.00363931747008" rpy="0 0 0"/>
+      <mass value="0.036373873548"/>
+      <inertia ixx="0.00000466674425374" ixy="3.22027695215e-7" ixz="0.00000298889945587" iyy="0.0000185469319146" iyz="-3.97268037289e-8" izz="0.0000193865964782"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Right_finger_1.stl"/>
+      </geometry>
+      <material name="color_187d86"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Right_finger_1.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Right_finger_2.stl"/>
+      </geometry>
+      <material name="color_e69938"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Right_finger_2.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Right_finger_3.stl"/>
+      </geometry>
+      <material name="color_acbac6"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Right_finger_3.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Right_finger_4.stl"/>
+      </geometry>
+      <material name="color_8394a8"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Right_finger_4.stl"/>
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Right_finger_5.stl"/>
+      </geometry>
+      <material name="color_65748a"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://linear_gripper/meshes/Right_finger_5.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_slide" type="prismatic">
+    <parent link="Fixed_wrist"/>
+    <child link="Left_finger"/>
+    <origin xyz="-0.01625 0 -0.086" rpy="0 -1.57079632679 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="0" upper="0.0524125" effort="10" velocity="2"/>
+  </joint>
+  <joint name="right_slide" type="prismatic">
+    <parent link="Fixed_wrist"/>
+    <child link="Right_finger"/>
+    <origin xyz="0.01625 0 -0.086" rpy="0 1.57079632679 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="0" upper="0.0524125" effort="10" velocity="2"/>
+    <mimic joint="left_slide" multiplier="1" offset="0"/>
+  </joint>
+  <!-- Gazebo: the joint states published, every joint held and moved by a position servo (launch/gazebo.launch.py bridges their topics) -->
+  <gazebo>
+    <plugin filename="gz-sim-joint-state-publisher-system" name="gz::sim::systems::JointStatePublisher"/>
+    <plugin filename="gz-sim-joint-position-controller-system" name="gz::sim::systems::JointPositionController">
+      <joint_name>left_slide</joint_name>
+      <topic>/model/linear_gripper/joint/left_slide/0/cmd_pos</topic>
+      <use_velocity_commands>true</use_velocity_commands>
+      <cmd_max>1.8</cmd_max>
+      <cmd_min>-1.8</cmd_min>
+    </plugin>
+    <plugin filename="gz-sim-joint-position-controller-system" name="gz::sim::systems::JointPositionController">
+      <joint_name>right_slide</joint_name>
+      <topic>/model/linear_gripper/joint/right_slide/0/cmd_pos</topic>
+      <use_velocity_commands>true</use_velocity_commands>
+      <cmd_max>1.8</cmd_max>
+      <cmd_min>-1.8</cmd_min>
+    </plugin>
+  </gazebo>
+</robot>
